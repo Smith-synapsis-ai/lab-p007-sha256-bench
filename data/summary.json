@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T04:45:34Z",
+  "generated_at": "2026-12-22T04:47:27Z",
   "counts": {
-    "pass": 52,
-    "partial": 3,
-    "fail": 15,
-    "error": 1,
+    "pass": 54,
+    "partial": 1,
+    "fail": 16,
+    "error": 0,
     "pending": 0,
     "total": 71,
     "stale": 0
@@ -32,17 +32,17 @@
     "library": {
       "label": "Git libraries",
       "total": 13,
-      "pass": 4,
-      "partial": 2,
-      "fail": 6,
-      "error": 1,
+      "pass": 5,
+      "partial": 1,
+      "fail": 7,
+      "error": 0,
       "pending": 0
     },
     "package-manager": {
       "label": "Package managers",
       "total": 14,
-      "pass": 7,
-      "partial": 1,
+      "pass": 8,
+      "partial": 0,
       "fail": 6,
       "error": 0,
       "pending": 0
@@ -61,24 +61,24 @@
     "actions": {
       "state": "ok",
       "records": 34,
-      "finished_at": "2026-12-22T04:44:23Z",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387"
+      "finished_at": "2026-12-22T04:46:35Z",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974749645"
     },
     "tools": {
       "state": "ok",
       "records": 37,
-      "finished_at": "2026-12-22T04:43:53Z",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419"
+      "finished_at": "2026-12-22T04:47:04Z",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974743407"
     }
   },
   "last_change": {
-    "at": "2026-12-22T04:43:34Z",
-    "id": "library/rugged",
-    "name": "Rugged (libgit2)",
-    "subject_version": "1.9.8 (libgit2 1.9.8)",
-    "from": null,
-    "to": "fail",
-    "title": "Rugged (libgit2) 1.9.8 (libgit2 1.9.8): new probe, fail",
-    "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083166"
+    "at": "2026-12-22T04:46:25Z",
+    "id": "library/git2-rs",
+    "name": "git2-rs (libgit2)",
+    "subject_version": "git2 v0.22.0 (libgit2-sys v0.19.0+2.0.0)",
+    "from": "partial",
+    "to": "pass",
+    "title": "git2-rs (libgit2) git2 v0.22.0 (libgit2-sys v0.19.0+2.0.0): partial → pass",
+    "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974743407/job/157368537518"
   }
 }

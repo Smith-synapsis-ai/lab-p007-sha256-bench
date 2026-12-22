@@ -3,6 +3,45 @@
   "note": "Newest first. Feed source for feed.xml.",
   "changes": [
     {
+      "entry_id": "tag:smith-synapsis-ai.github.io,2026-12-22:lab-p007-sha256-bench:library/git2-rs:20261222T044625Z",
+      "at": "2026-12-22T04:46:25Z",
+      "id": "library/git2-rs",
+      "name": "git2-rs (libgit2)",
+      "kind": "library",
+      "subject_version": "git2 v0.22.0 (libgit2-sys v0.19.0+2.0.0)",
+      "from": "partial",
+      "to": "pass",
+      "evidence": "All 12 checks pass: open a git-CLI clone (Repository::open ok); CLI clone: HEAD is 64 hex and equals the CLI (HEAD 2fcbdc65…7dd5 vs CLI 2fcbdc65…7dd5); CLI clone: walk the log (2 commits (CLI 2)); CLI clone: read a blob (README blob 20f6b1c6…7fa6)",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest git2 crate (default features), checks HEAD, walks the log, reads a blob, then Repository::clone over HTTPS and from a local file:// path.",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974743407/job/157368537518"
+    },
+    {
+      "entry_id": "tag:smith-synapsis-ai.github.io,2026-12-22:lab-p007-sha256-bench:library/jgit:20261222T044607Z",
+      "at": "2026-12-22T04:46:07Z",
+      "id": "library/jgit",
+      "name": "JGit",
+      "kind": "library",
+      "subject_version": "8.0.0.202612020050-r (Java 25.0.5.1)",
+      "from": "error",
+      "to": "fail",
+      "evidence": "CLI clone: HEAD: failed. java.io.IOException: java.util.concurrent.ExecutionException: java.io.IOException: Cannot read file /home/runner/work/_temp/probe-work-2259/cli/.git/packed-refs",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest JGit (Git.open), resolves HEAD and walks the log, then cloneRepository over HTTPS.",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974743407/job/157368537704"
+    },
+    {
+      "entry_id": "tag:smith-synapsis-ai.github.io,2026-12-22:lab-p007-sha256-bench:pkg/bundler:20261222T044541Z",
+      "at": "2026-12-22T04:45:41Z",
+      "id": "pkg/bundler",
+      "name": "Bundler",
+      "kind": "package-manager",
+      "subject_version": "4.1.3",
+      "from": "partial",
+      "to": "pass",
+      "evidence": "All 6 checks pass: bundle install pinned by sha (exit 0 ); Gemfile.lock revision is a 64-char ID of the pin (sha) (revision 2fcbdc65…7dd5); require the gem (sha) (hello from a SHA-256 repository); bundle install pinned by tag (exit 0 )",
+      "tested": "bundle install of the Ruby fixture from the SHA-256 pkg repo with git:, ref: <64-char sha> and with tag: v0.1.0 (latest Bundler), checking Gemfile.lock revision and require.",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974743407/job/157368537594"
+    },
+    {
       "entry_id": "tag:smith-synapsis-ai.github.io,2026-12-22:lab-p007-sha256-bench:library/rugged:20261222T044334Z",
       "at": "2026-12-22T04:43:34Z",
       "id": "library/rugged",
