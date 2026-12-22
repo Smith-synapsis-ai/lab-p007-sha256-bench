@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GUI clients, editors and hosting software (documentation-based list)
+    url: https://github.com/qnighy/are-we-sha256-yet
+    about: Are We SHA-256 Yet? by qnighy covers software we cannot test in CI. Documentation-only entries belong there.
+  - name: Questions and ideas
+    url: https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/discussions
+    about: Ask or discuss in this repository's Discussions.

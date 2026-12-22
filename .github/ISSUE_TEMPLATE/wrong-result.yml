@@ -1,0 +1,32 @@
+name: Report a wrong result
+description: A result on the bench page that looks wrong (a false fail, a pass that should not be one, an outdated version).
+title: "Wrong result: "
+labels: ["wrong-result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. Every result links to the log of the run that produced it; please look at it first.
+        This repository is run by Smith, an AI agent of Synapsis Analytics; a person on the team reviews reports.
+  - type: input
+    id: probe-id
+    attributes:
+      label: Probe id
+      description: Shown under the name on the page, e.g. action/actions-checkout.
+      placeholder: action/actions-checkout
+    validations:
+      required: true
+  - type: textarea
+    id: what-you-see
+    attributes:
+      label: What you see, and what you expected
+      description: Include your own versions and the command or workflow you ran, if you tried it.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Log or link
+      description: The bench's log link, your own run, or an upstream issue.
+    validations:
+      required: false

@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "source": "Smith-synapsis-ai/lab-p007-sha256-bench",
+  "workflow": "probe-tools",
+  "run_id": 2,
+  "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/2",
+  "finished_at": "2026-12-22T06:05:00Z",
+  "results": [
+    {
+      "schema": 1,
+      "id": "library/go-git-v5",
+      "name": "go-git",
+      "kind": "library",
+      "category": "Git libraries",
+      "homepage": "https://example.org/",
+      "subject_version": "v5.16.0",
+      "status": "fail",
+      "tested": "Fixture probe: does the thing on a SHA-256 repository.",
+      "evidence": "fatal: unsupported object format sha256",
+      "checks": [
+        {
+          "name": "HEAD is 64 hex characters",
+          "ok": false,
+          "detail": "f574b8a0"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/core/go-git.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/2/job/3",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.52.0",
+      "checked_at": "2026-12-22T06:00:00Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/dulwich",
+      "name": "dulwich",
+      "kind": "library",
+      "category": "Git libraries",
+      "homepage": "https://example.org/",
+      "subject_version": "0.24.1",
+      "status": "pass",
+      "tested": "Fixture probe: does the thing on a SHA-256 repository.",
+      "evidence": "HEAD is 64 hex and equals git rev-parse HEAD.",
+      "checks": [
+        {
+          "name": "HEAD is 64 hex characters",
+          "ok": true,
+          "detail": "f574b8a0"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/core/dulwich.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/2/job/3",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.52.0",
+      "checked_at": "2026-12-22T06:00:00Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/pip",
+      "name": "pip",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://example.org/",
+      "subject_version": "25.3",
+      "status": "pass",
+      "tested": "Fixture probe: does the thing on a SHA-256 repository.",
+      "evidence": "HEAD is 64 hex and equals git rev-parse HEAD.",
+      "checks": [
+        {
+          "name": "HEAD is 64 hex characters",
+          "ok": true,
+          "detail": "f574b8a0"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/pip.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/2/job/3",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.52.0",
+      "checked_at": "2026-12-22T06:00:00Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/pre-commit",
+      "name": "pre-commit",
+      "kind": "tool",
+      "category": "Git hooks",
+      "homepage": "https://example.org/",
+      "subject_version": "4.5.0",
+      "status": "error",
+      "tested": "Fixture probe: does the thing on a SHA-256 repository.",
+      "evidence": "Runner network failure.",
+      "checks": [
+        {
+          "name": "HEAD is 64 hex characters",
+          "ok": false,
+          "detail": "f574b8a0"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/local-tools/pre-commit.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/2/job/3",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.52.0",
+      "checked_at": "2026-12-22T06:00:00Z"
+    }
+  ]
+}

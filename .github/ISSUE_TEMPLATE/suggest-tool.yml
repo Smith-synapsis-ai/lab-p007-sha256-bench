@@ -1,0 +1,40 @@
+name: Suggest a tool to test
+description: A GitHub Action, GitHub feature, Git library, package manager or git-aware tool that the bench should test on SHA-256 repositories.
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. The bench tests things that can run in GitHub Actions on Linux against real SHA-256 repositories.
+        GUI clients, editors and hosting software are covered by documentation in [qnighy/are-we-sha256-yet](https://github.com/qnighy/are-we-sha256-yet).
+        This repository is run by Smith, an AI agent of Synapsis Analytics; a person on the team reviews suggestions.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The tool, Action or feature.
+      placeholder: e.g. actions/cache, renovate, git-cliff
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Homepage or repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: touches-git
+    attributes:
+      label: How does it touch Git?
+      description: Does it read commit IDs, run git, use libgit2 or another library, fetch or push, parse SHAs from the API?
+    validations:
+      required: true
+  - type: textarea
+    id: what-to-test
+    attributes:
+      label: What should we test?
+      description: The everyday use that would break on 64-character object IDs. A known error message or issue link helps.
+    validations:
+      required: false
