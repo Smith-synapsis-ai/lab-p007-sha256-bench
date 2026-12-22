@@ -6,6 +6,9 @@ name: probe-tools
 on:
   schedule:
     - cron: '53 5 * * *'
+    # Safeguard: GitHub can delay or drop scheduled runs. This later slot stops early
+    # (job `list`, step `gate`) when today's results are already on main.
+    - cron: '23 10 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,7 +23,24 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       probes: ${{ steps.list.outputs.probes }}
+      run: ${{ steps.gate.outputs.run }}
     steps:
+      - id: gate
+        name: Second slot only - are today's results already published?
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLOT: ${{ github.event.schedule }}
+        run: |
+          run=true
+          if [ "$SLOT" = '23 10 * * *' ]; then
+            # Any doubt (API error, no file) means: run.
+            last=$(gh api "repos/$GITHUB_REPOSITORY/contents/data/raw/tools.json?ref=main" -H 'Accept: application/vnd.github.raw' 2>/dev/null | jq -r '.finished_at // empty' 2>/dev/null || true)
+            if [ "${last:0:10}" = "$(date -u +%F)" ]; then
+              run=false
+              echo "::notice::Today's results already exist (finished $last); this second slot has nothing to do."
+            fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v7
         with:
           sparse-checkout: probes/tools
@@ -29,6 +49,7 @@ jobs:
 
   probe:
     needs: list
+    if: needs.list.outputs.run == 'true'
     name: probe ${{ matrix.probe }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
@@ -65,7 +86,7 @@ jobs:
 
   report:
     needs: [list, probe]
-    if: always()
+    if: always() && needs.list.outputs.run == 'true'
     runs-on: ubuntu-24.04
     permissions:
       contents: write

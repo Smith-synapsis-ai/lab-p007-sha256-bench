@@ -51,6 +51,8 @@ errline() {
   local l
   l=$(grep -E '^[A-Za-z.]*(Error|Exception): ' "$f" 2>/dev/null | tail -1)
   [ -z "$l" ] && l=$(grep -iE 'fatal:|mismatched algorithm|object.?format' "$f" 2>/dev/null | grep -vE '^\+ ' | head -1 | sed 's/^[[:space:]]*//')
+  # uv prints a chain of causes ("cause:", "Caused by:" or a tree); the last one is the root cause.
+  [ -z "$l" ] && l=$(grep -E '^[[:space:]]*(cause: |Caused by: |╰─▶ )' "$f" 2>/dev/null | tail -1 | sed -E 's/^[[:space:]]*(cause: |Caused by: |╰─▶ )//')
   [ -z "$l" ] && l=$(grep -iE 'fatal|error|panic|exception|unsupported|invalid|mismatch|cannot|unable|failed|not found|unknown' "$f" 2>/dev/null | grep -vE '^\+ |npm (warn|notice)' | head -1)
   [ -z "$l" ] && l=$(grep -v '^\s*$' "$f" 2>/dev/null | tail -1)
   printf '%s' "$l" | sed $'s/\x1b\\[[0-9;]*m//g' | cut -c1-300
