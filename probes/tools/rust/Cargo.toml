@@ -5,4 +5,4 @@ edition = "2021"
 publish = false
 
 [dependencies]
-git2 = "*"
+git2 = { version = "*", features = ["https"] }

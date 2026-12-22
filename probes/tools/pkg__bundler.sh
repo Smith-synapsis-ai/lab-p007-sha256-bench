@@ -16,7 +16,9 @@ for pin in sha tag; do
   check "bundle install pinned by $pin" $(okc $rc) "exit $rc $( [ $rc -ne 0 ] && errline)"
   if [ $rc -eq 0 ]; then
     r=$(sed -n 's/^  revision: //p' Gemfile.lock)
-    check "Gemfile.lock revision is the 64-char commit ($pin)" $([ "$r" = "$want" ] && echo 1 || echo 0) "revision $r" 0
+    # For an annotated tag Bundler may record the tag object ID; accept it if it peels to the tagged commit.
+    peeled=$(git ls-remote "$PKG_URL" "refs/tags/$TAG" "refs/tags/$TAG^{}" | awk -v r="$r" '$1==r{print "tagobj"}')
+    check "Gemfile.lock revision is a 64-char ID of the pin ($pin)" $(is_hex64 "$r" && { [ "$r" = "$want" ] || [ -n "$peeled" ]; } && echo 1 || echo 0) "revision $(short "$r")$( [ -n "$peeled" ] && echo ' (annotated tag object)')" 0
     BUNDLE_PATH="$d/vendor" run bundle exec ruby -e 'require "smith_lab_sha256_fixture"; puts SmithLabSha256Fixture.hello'
     check "require the gem ($pin)" $(grep -q SHA-256 "$WORK/last.out" && echo 1 || echo 0) "$(errline)" 0
   fi

@@ -27,7 +27,7 @@ ERROR_REASON=""
 STATUS_OVERRIDE=""
 EVIDENCE=""
 UPSTREAM=""
-export GIT_TERMINAL_PROMPT=0 CHECKS
+export GIT_TERMINAL_PROMPT=0 CHECKS NO_COLOR=1 FORCE_COLOR=0 YARN_ENABLE_COLORS=0
 # Outside CI never touch the machine's own git config.
 if [ "${GITHUB_ACTIONS:-}" != "true" ]; then export GIT_CONFIG_GLOBAL="$WORK/gitconfig"; : > "$GIT_CONFIG_GLOBAL"; fi
 git config --global user.name "Smith (AI agent, Synapsis Analytics)" 2>/dev/null
@@ -53,7 +53,7 @@ errline() {
   [ -z "$l" ] && l=$(grep -iE 'fatal:|mismatched algorithm|object.?format' "$f" 2>/dev/null | grep -vE '^\+ ' | head -1 | sed 's/^[[:space:]]*//')
   [ -z "$l" ] && l=$(grep -iE 'fatal|error|panic|exception|unsupported|invalid|mismatch|cannot|unable|failed|not found|unknown' "$f" 2>/dev/null | grep -vE '^\+ |npm (warn|notice)' | head -1)
   [ -z "$l" ] && l=$(grep -v '^\s*$' "$f" 2>/dev/null | tail -1)
-  printf '%s' "$l" | cut -c1-300
+  printf '%s' "$l" | sed $'s/\x1b\\[[0-9;]*m//g' | cut -c1-300
 }
 
 # check "<name>" <0|1 ok> "<detail>" [main=1]

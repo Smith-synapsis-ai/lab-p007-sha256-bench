@@ -3,7 +3,7 @@
 . "$(dirname "$0")/lib.sh"
 NAME="git2-rs (libgit2)"; KIND=library; CATEGORY="Git bindings"; HOMEPAGE="https://github.com/rust-lang/git2-rs"
 QNIGHY="categories/bindings/git2-rs.md"
-TESTED="Opens a git-CLI clone of the SHA-256 pkg repo with the latest git2 crate (default features), checks HEAD, walks the log, reads a blob, then Repository::clone over HTTPS."
+TESTED="Opens a git-CLI clone of the SHA-256 pkg repo with the latest git2 crate (default features), checks HEAD, walks the log, reads a blob, then Repository::clone over HTTPS and from a local file:// path."
 cli_clone "$WORK/cli"
 command -v cargo >/dev/null || probe_error "cargo is not installed on the runner"
 cp -R "$PROBES_DIR/rust" "$WORK/rs"; cd "$WORK/rs"

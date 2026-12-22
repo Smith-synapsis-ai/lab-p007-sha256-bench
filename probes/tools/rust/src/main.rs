@@ -38,5 +38,10 @@ fn main() {
         Ok(r) => { check("clone over HTTPS", true, "Repository::clone ok", false); probe("git2 clone", &r, expect, count, false); }
         Err(e) => { check("clone over HTTPS", false, &e.to_string(), false); }
     }
+    let local = format!("{}-local", dest);
+    match git2::Repository::clone(&format!("file://{}", cli), &local) {
+        Ok(r) => { check("clone from a local file:// SHA-256 repo", true, "Repository::clone ok", false); probe("git2 local clone", &r, expect, count, false); }
+        Err(e) => { check("clone from a local file:// SHA-256 repo", false, &e.to_string(), false); }
+    }
     println!("DONE");
 }
