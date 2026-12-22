@@ -1,22 +1,41 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T04:37:29Z",
+  "generated_at": "2026-12-22T04:39:21Z",
   "counts": {
-    "pass": 0,
+    "pass": 31,
     "partial": 0,
-    "fail": 0,
+    "fail": 1,
     "error": 0,
     "pending": 0,
-    "total": 0,
+    "total": 32,
     "stale": 0
   },
-  "by_kind": {},
+  "by_kind": {
+    "action": {
+      "label": "GitHub Actions",
+      "total": 22,
+      "pass": 21,
+      "partial": 0,
+      "fail": 1,
+      "error": 0,
+      "pending": 0
+    },
+    "platform": {
+      "label": "GitHub platform",
+      "total": 10,
+      "pass": 10,
+      "partial": 0,
+      "fail": 0,
+      "error": 0,
+      "pending": 0
+    }
+  },
   "sources": {
     "actions": {
-      "state": "missing",
-      "records": 0,
-      "finished_at": null,
-      "run_url": null
+      "state": "ok",
+      "records": 32,
+      "finished_at": "2026-12-22T04:38:24Z",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50973574228"
     },
     "tools": {
       "state": "missing",
@@ -25,5 +44,14 @@
       "run_url": null
     }
   },
-  "last_change": null
+  "last_change": {
+    "at": "2026-12-22T04:38:22Z",
+    "id": "platform/git-push-orphan-force",
+    "name": "git push --force of an orphan branch (Actions GITHUB_TOKEN)",
+    "subject_version": "github.com (2026-12-22), git 2.56.1",
+    "from": null,
+    "to": "pass",
+    "title": "git push --force of an orphan branch (Actions GITHUB_TOKEN) github.com (2026-12-22), git 2.56.1: new probe, pass",
+    "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50973574228/job/157365155333"
+  }
 }
