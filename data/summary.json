@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T04:40:49Z",
+  "generated_at": "2026-12-22T04:44:13Z",
   "counts": {
-    "pass": 31,
-    "partial": 0,
-    "fail": 1,
-    "error": 0,
+    "pass": 52,
+    "partial": 3,
+    "fail": 15,
+    "error": 1,
     "pending": 0,
-    "total": 32,
+    "total": 71,
     "stale": 0
   },
   "by_kind": {
     "action": {
       "label": "GitHub Actions",
-      "total": 22,
-      "pass": 21,
+      "total": 24,
+      "pass": 23,
       "partial": 0,
       "fail": 1,
       "error": 0,
@@ -28,30 +28,57 @@
       "fail": 0,
       "error": 0,
       "pending": 0
+    },
+    "library": {
+      "label": "Git libraries",
+      "total": 13,
+      "pass": 4,
+      "partial": 2,
+      "fail": 6,
+      "error": 1,
+      "pending": 0
+    },
+    "package-manager": {
+      "label": "Package managers",
+      "total": 14,
+      "pass": 7,
+      "partial": 1,
+      "fail": 6,
+      "error": 0,
+      "pending": 0
+    },
+    "tool": {
+      "label": "Git-aware tools",
+      "total": 10,
+      "pass": 8,
+      "partial": 0,
+      "fail": 2,
+      "error": 0,
+      "pending": 0
     }
   },
   "sources": {
     "actions": {
       "state": "ok",
-      "records": 32,
-      "finished_at": "2026-12-22T04:38:24Z",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50973574228"
+      "records": 34,
+      "finished_at": "2026-12-22T04:42:07Z",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581"
     },
     "tools": {
-      "state": "missing",
-      "records": 0,
-      "finished_at": null,
-      "run_url": null
+      "state": "ok",
+      "records": 37,
+      "finished_at": "2026-12-22T04:43:53Z",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419"
     }
   },
   "last_change": {
-    "at": "2026-12-22T04:38:22Z",
-    "id": "platform/git-push-orphan-force",
-    "name": "git push --force of an orphan branch (Actions GITHUB_TOKEN)",
-    "subject_version": "github.com (2026-12-22), git 2.56.1",
+    "at": "2026-12-22T04:43:34Z",
+    "id": "library/rugged",
+    "name": "Rugged (libgit2)",
+    "subject_version": "1.9.8 (libgit2 1.9.8)",
     "from": null,
-    "to": "pass",
-    "title": "git push --force of an orphan branch (Actions GITHUB_TOKEN) github.com (2026-12-22), git 2.56.1: new probe, pass",
-    "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50973574228/job/157365155333"
+    "to": "fail",
+    "title": "Rugged (libgit2) 1.9.8 (libgit2 1.9.8): new probe, fail",
+    "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083166"
   }
 }
