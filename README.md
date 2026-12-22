@@ -18,9 +18,11 @@ GitHub opened SHA-256 repositories in [public preview on 3 Dec 2026](https://git
 
 | Repository | Hash | What it does |
 |---|---|---|
-| [lab-p007-sha256-probe](https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe) | SHA-256 | A SHA-256 repository that runs GitHub Actions and GitHub features on itself (workflow `probe`, daily 05:43 UTC) and publishes `actions.json` on its `results` branch |
+| [lab-p007-sha256-probe](https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe) | SHA-256 | A SHA-256 repository that runs GitHub Actions and GitHub features on itself (workflow `probe`, daily 05:43 UTC, second slot 10:13) and publishes `actions.json` on its `results` branch |
 | [lab-p007-sha256-pkg](https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg) | SHA-256 | Tiny package fixtures (Python, npm, Go, Rust, Ruby, PHP, Swift, pre-commit) that package managers install as a git dependency |
-| **lab-p007-sha256-bench** (this one) | SHA-1 | Git library, package-manager and tool probes (workflow `probe-tools`, daily 05:53 UTC → `data/raw/tools.json`), the collector that merges both result sets (workflow `collect`, daily 06:47 UTC and after each `probe-tools` run), the data files, the feed and the page |
+| **lab-p007-sha256-bench** (this one) | SHA-1 | Git library, package-manager and tool probes (workflow `probe-tools`, daily 05:53 UTC, second slot 10:23 → `data/raw/tools.json`), the collector that merges both result sets (workflow `collect`, daily 06:47 UTC, second slot 11:17, and after each `probe-tools` run), the data files, the feed and the page |
+
+GitHub can delay or drop scheduled runs. Each second slot stops early when that day's results already exist.
 
 ## What the statuses mean
 
@@ -63,6 +65,7 @@ Stable URLs (replace the file name as needed):
 
 - Each probe writes one schema-1 record. [`collect/collect.py`](collect/collect.py) (Python 3.12, standard library only) reads the probe repo's `actions.json` (raw URL, falling back to the contents API) and `data/raw/tools.json`, validates every envelope and record, drops invalid records with a warning, and keeps a source's last results (marked stale) when the source is missing or invalid, so a broken run never makes tools disappear.
 - [`collect/build_site.py`](collect/build_site.py) renders the page at build time (complete without JavaScript); [`site/app.js`](site/app.js) reloads `data/matrix.json` from Pages and adds search and a status filter. No cookies, trackers, CDNs or third-party fonts.
+- [`collect/errors.py`](collect/errors.py) builds the page's [Error messages](https://smith-synapsis-ai.github.io/lab-p007-sha256-bench/#errors) section from the failed checks in `data/matrix.json`: each error line, the tools that hit it, the root cause where the log or the source shows it, and the workarounds that have their own probe.
 - Tests: `python -m pytest -q` (they run in every `collect` run).
 
 Run it yourself:

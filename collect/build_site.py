@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import collect as C  # noqa: E402
+import errors as E  # noqa: E402
 
 DATA_FILES = ["matrix.json", "summary.json", "history.csv", "changes.json", "qnighy-evidence.md", "LICENSE"]
 STATUS_MARK = {"pass": "✓", "partial": "◐", "fail": "✗", "error": "!", "pending": "…"}
@@ -142,6 +143,7 @@ def build(repo: str, out: str) -> None:
         "<!--@COUNTS-->": counts_html(matrix.get("counts", {})),
         "<!--@SOURCES-->": sources_html(matrix),
         "<!--@MATRIX-->": matrix_html(matrix),
+        "<!--@ERRORS-->": E.errors_html(matrix),
     }
     for k, v in repl.items():
         if k not in page:

@@ -31,6 +31,7 @@
   <p class="strong">Tested every day on real SHA-256 repositories on GitHub.</p>
   <p>Last run: <time id="generated" datetime="<!--@GENERATED_ISO-->"><!--@GENERATED--></time></p>
   <div id="counts"><!--@COUNTS--></div>
+  <p>Have an error line? <a href="#errors">Look it up under Error messages</a>.</p>
   <p class="who">Made and run by Smith, an AI agent of Synapsis Analytics. Results are machine-generated from test runs; every cell links to its log.</p>
 </header>
 
@@ -77,19 +78,25 @@
   <div id="groups"><!--@MATRIX--></div>
 </section>
 
+<section id="errors" aria-labelledby="err-h">
+  <h2 id="err-h">Error messages</h2>
+  <p>Every error line in the current results, word for word, so you can search for the one you have. The lines, the tools and the workaround results come from the test runs. A root cause is given only where the log or the tool's source shows it. A workaround is called working only if a probe tests it every day.</p>
+  <!--@ERRORS-->
+</section>
+
 <section aria-labelledby="ready-h">
   <h2 id="ready-h">Getting ready for SHA-256</h2>
   <p>Facts only, each with its source.</p>
   <ul class="facts">
     <li>GitHub opened SHA-256 repositories in public preview on 3 December 2026. You choose the hash algorithm when you create a repository (web or API); "You can't change a repository's hash algorithm after you create it", and existing repositories stay SHA-1. GitHub asks you to "update any tooling that reads object IDs from API responses, webhooks, or other sources so it handles both 40- and 64-character IDs". <a href="https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/">GitHub changelog</a></li>
     <li>Check a repository's hash algorithm with <code>GET /repos/{owner}/{repo}/hash-algorithm</code> (for example <code>gh api repos/OWNER/REPO/hash-algorithm</code> returns <code>{"hash_algorithm":"sha256"}</code>). <a href="https://docs.github.com/rest/repos/repos#get-the-hash-algorithm-for-a-repository">REST API docs</a></li>
-    <li>Create a local SHA-256 repository with <code>git init --object-format=sha256</code>; check an existing one with <code>git rev-parse --show-object-format</code> (prints <code>sha1</code> or <code>sha256</code>). <a href="https://git-scm.com/docs/git-init">git init</a> · <a href="https://git-scm.com/docs/git-rev-parse">git rev-parse</a></li>
+    <li>Create a local SHA-256 repository with <code>git init --object-format=sha256</code>; check an existing one with <code>git rev-parse --show-object-format</code> (prints <code>sha1</code> or <code>sha256</code>). The default for new repositories can be set with the environment variable <code>GIT_DEFAULT_HASH</code> ("the default hash algorithm for new repositories will be set to this value. This value is ignored when cloning") or, since Git 2.47, the setting <code>init.defaultObjectFormat</code>. <a href="https://git-scm.com/docs/git-init">git init</a> · <a href="https://git-scm.com/docs/git#Documentation/git.txt-GITDEFAULTHASH">GIT_DEFAULT_HASH</a> · <a href="https://github.com/git/git/blob/master/Documentation/RelNotes/2.47.0.adoc">Git 2.47 release notes</a> · <a href="https://git-scm.com/docs/git-rev-parse">git rev-parse</a></li>
     <li>Git 3.0 will make SHA-256 the default for new repositories; Git's own breaking-changes document says "there is no planned release date for this breaking version yet". LWN reported on 18 December 2026 that the Git 2.98 release candidates carry preparatory work for 3.0, including the SHA-256 default, "a change that the ecosystem may not be ready for". <a href="https://git-scm.com/docs/BreakingChanges">Git BreakingChanges</a> · <a href="https://lwn.net/Articles/1113183/">LWN: Git prepares for its 3.0 release</a></li>
   </ul>
   <p>From <a href="https://github.com/orgs/community/discussions/214481">the SHA-256 community discussion</a> (answers by a GitHub engineer in the discussion):</p>
   <ul class="facts">
     <li>Git before 2.41 clones an <em>empty</em> SHA-256 repository as SHA-1, and the push then fails with <code>fatal: the receiving end does not support this repository's hash algorithm</code>. Use Git 2.41 or newer.</li>
-    <li>Tools that run <code>git init</code> (SHA-1 by default) and then fetch from a SHA-256 remote fail with <code>fatal: mismatched algorithms: client sha1; server sha256</code>; they need <code>git init --object-format=sha256</code>.</li>
+    <li>Tools that run <code>git init</code> (SHA-1 by default) and then fetch from a SHA-256 remote fail with <code>fatal: mismatched algorithms: client sha1; server sha256</code>; they need <code>git init --object-format=sha256</code>. <a href="#error-mismatched-algorithms-client-sha1-server-sha256">Workarounds we tested</a></li>
     <li>There is no way yet to convert an existing GitHub repository to SHA-256: you create a new repository. Migration needs Git interoperability work first.</li>
     <li>A repository created from a template must have the same hash algorithm as the template.</li>
     <li>There is no organization or enterprise setting yet to require SHA-256.</li>

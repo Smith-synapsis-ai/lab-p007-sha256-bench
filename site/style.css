@@ -76,6 +76,13 @@ td:nth-child(6) { white-space: nowrap; }
 .pid { font-size: .78rem; color: var(--muted); font-weight: normal; }
 .empty { padding: 1rem; background: var(--soft); border-radius: 6px; }
 .facts li { margin: .3rem 0; }
+.errindex { padding-left: 1.2rem; }
+.errindex li { margin: .25rem 0; }
+.err { border: 1px solid var(--line); border-radius: 8px; padding: .1rem 1rem .4rem; margin: 1rem 0; scroll-margin-top: 1rem; }
+.err h3 { overflow-wrap: anywhere; }
+.err p, .err ul { margin: .4rem 0; }
+.err li { overflow-wrap: anywhere; }
+.anchor { text-decoration: none; }
 footer { margin-top: 3rem; color: var(--muted); font-size: .88rem; border-top: 1px solid var(--line); }
 [hidden] { display: none !important; }
 

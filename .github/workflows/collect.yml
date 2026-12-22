@@ -9,6 +9,9 @@ name: collect
 on:
   schedule:
     - cron: "47 6 * * *"
+    # Safeguard: GitHub can delay or drop scheduled runs. This later slot stops
+    # early (job `gate`) when the page already holds the newest probe results.
+    - cron: "17 11 * * *"
   workflow_dispatch:
   workflow_run:
     workflows: ["probe-tools"]
@@ -29,7 +32,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+    steps:
+      - id: gate
+        name: Second slot only - does the matrix already hold the newest results?
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLOT: ${{ github.event.schedule }}
+        run: |
+          run=true
+          if [ "$SLOT" = '17 11 * * *' ]; then
+            # Any doubt (API error, missing file) means: run.
+            raw() { gh api "repos/$1" -H 'Accept: application/vnd.github.raw' 2>/dev/null || true; }
+            raw "$GITHUB_REPOSITORY/contents/data/matrix.json?ref=main" > matrix.json
+            actions=$(raw "Smith-synapsis-ai/lab-p007-sha256-probe/contents/actions.json?ref=results" | jq -r '.finished_at // empty' || true)
+            tools=$(raw "$GITHUB_REPOSITORY/contents/data/raw/tools.json?ref=main" | jq -r '.finished_at // empty' || true)
+            if [ -n "$actions" ] && [ -n "$tools" ] && jq -e --arg d "$(date -u +%F)" --arg a "$actions" --arg t "$tools" \
+                '(.generated_at | startswith($d)) and .sources.actions.finished_at == $a and .sources.tools.finished_at == $t' matrix.json > /dev/null; then
+              run=false
+              echo "::notice::Today's matrix already holds the newest results of both sources; this second slot has nothing to do."
+            fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
   collect:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
