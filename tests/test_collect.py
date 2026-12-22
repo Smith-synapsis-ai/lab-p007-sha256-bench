@@ -60,7 +60,8 @@ def test_first_run_merges_both_sources_and_drops_bad_records(repo, capsys):
     r = next(r for r in m["results"] if r["id"] == "library/go-git-v5")
     assert r["first_seen"] == r["status_since"] == r["checked_at"]
     assert r["previous_status"] is None and r["stale"] is False and r["source"] == "tools"
-    assert "dropped record" in capsys.readouterr().err
+    cap = capsys.readouterr()
+    assert "dropped record" in cap.out + cap.err  # ::warning:: on stdout in Actions
     changes = json.loads((repo / "data" / "changes.json").read_text())["changes"]
     assert len(changes) == 7 and all(e["from"] is None for e in changes)
 
