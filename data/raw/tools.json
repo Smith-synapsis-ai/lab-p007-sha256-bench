@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Smith-synapsis-ai/lab-p007-sha256-bench",
   "workflow": "probe-tools",
-  "run_id": 50985980627,
-  "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627",
-  "finished_at": "2026-12-22T06:01:54Z",
+  "run_id": 51063624275,
+  "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275",
+  "finished_at": "2026-12-22T13:01:16Z",
   "results": [
     {
       "schema": 1,
@@ -46,15 +46,15 @@
         {
           "name": "create a commit",
           "ok": true,
-          "detail": "new commit d004149d…a385"
+          "detail": "new commit 1b83a3f7…588b"
         }
       ],
       "upstream": [],
       "qnighy": "categories/core/dulwich.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076338",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187915",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:30Z"
+      "checked_at": "2026-12-22T13:00:11Z"
     },
     {
       "schema": 1,
@@ -111,15 +111,15 @@
         {
           "name": "create a commit",
           "ok": true,
-          "detail": "new commit ca35d797…a1a3"
+          "detail": "new commit 586b7b06…268d"
         }
       ],
       "upstream": [],
       "qnighy": "categories/frontends/git.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076411",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187732",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:11Z"
+      "checked_at": "2026-12-22T12:59:54Z"
     },
     {
       "schema": 1,
@@ -196,10 +196,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/bindings/git2-rs.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076321",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187876",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:58Z"
+      "checked_at": "2026-12-22T13:00:31Z"
     },
     {
       "schema": 1,
@@ -251,10 +251,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/core/gitoxide.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076330",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187801",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:18Z"
+      "checked_at": "2026-12-22T12:59:55Z"
     },
     {
       "schema": 1,
@@ -301,10 +301,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/bindings/gitpython.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076417",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187804",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:30Z"
+      "checked_at": "2026-12-22T12:59:58Z"
     },
     {
       "schema": 1,
@@ -331,10 +331,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/core/go-git.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076518",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187814",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:52Z"
+      "checked_at": "2026-12-22T13:00:14Z"
     },
     {
       "schema": 1,
@@ -391,10 +391,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/core/go-git.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076381",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187795",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:38Z"
+      "checked_at": "2026-12-22T13:00:19Z"
     },
     {
       "schema": 1,
@@ -431,10 +431,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/core/isomorphic-git.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076384",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187952",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:30Z"
+      "checked_at": "2026-12-22T12:59:58Z"
     },
     {
       "schema": 1,
@@ -446,7 +446,7 @@
       "subject_version": "8.0.0.202612020050-r (Java 25.0.5.1)",
       "status": "fail",
       "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest JGit (Git.open), resolves HEAD and walks the log, then cloneRepository over HTTPS.",
-      "evidence": "CLI clone: HEAD: failed. java.io.IOException: java.util.concurrent.ExecutionException: java.io.IOException: Cannot read file /home/runner/work/_temp/probe-work-2091/cli/.git/packed-refs",
+      "evidence": "CLI clone: HEAD: failed. java.io.IOException: java.util.concurrent.ExecutionException: java.io.IOException: Cannot read file /home/runner/work/_temp/probe-work-2069/cli/.git/packed-refs",
       "checks": [
         {
           "name": "open a git-CLI clone",
@@ -456,7 +456,7 @@
         {
           "name": "CLI clone: HEAD",
           "ok": false,
-          "detail": "java.io.IOException: java.util.concurrent.ExecutionException: java.io.IOException: Cannot read file /home/runner/work/_temp/probe-work-2091/cli/.git/packed-refs"
+          "detail": "java.io.IOException: java.util.concurrent.ExecutionException: java.io.IOException: Cannot read file /home/runner/work/_temp/probe-work-2069/cli/.git/packed-refs"
         },
         {
           "name": "clone over HTTPS",
@@ -466,10 +466,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/core/jgit.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076370",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187896",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:39Z"
+      "checked_at": "2026-12-22T13:00:24Z"
     },
     {
       "schema": 1,
@@ -496,10 +496,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/bindings/libgit2sharp.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076519",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187933",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:42Z"
+      "checked_at": "2026-12-22T13:00:13Z"
     },
     {
       "schema": 1,
@@ -511,12 +511,12 @@
       "subject_version": "1.21.1 (libgit2 1.9.8)",
       "status": "fail",
       "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest pygit2 wheel (bundled libgit2), checks HEAD, walks the log, reads a blob, then clone_repository over HTTPS and a commit.",
-      "evidence": "open a git-CLI clone: failed. InvalidError: /home/runner/work/_temp/probe-work-2321/cli: unknown object format 'sha256'",
+      "evidence": "open a git-CLI clone: failed. InvalidError: /home/runner/work/_temp/probe-work-2727/cli: unknown object format 'sha256'",
       "checks": [
         {
           "name": "open a git-CLI clone",
           "ok": false,
-          "detail": "InvalidError: /home/runner/work/_temp/probe-work-2321/cli: unknown object format 'sha256'"
+          "detail": "InvalidError: /home/runner/work/_temp/probe-work-2727/cli: unknown object format 'sha256'"
         },
         {
           "name": "clone over HTTPS (clone_repository)",
@@ -526,10 +526,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/bindings/pygit2.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076362",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187850",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:17Z"
+      "checked_at": "2026-12-22T13:00:14Z"
     },
     {
       "schema": 1,
@@ -556,10 +556,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/bindings/rugged.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076456",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187875",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:43Z"
+      "checked_at": "2026-12-22T13:00:56Z"
     },
     {
       "schema": 1,
@@ -571,7 +571,7 @@
       "subject_version": "4.3.0",
       "status": "partial",
       "tested": "Runs simple-git revparse, log, branch, clone and commit against the SHA-256 pkg repo and checks the parsed 64-hex hashes.",
-      "evidence": "4/5 checks pass; failing: commit() returns the new commit: commit() -> '48b90d244e47a52764922edcfdaea449eb8dcc00' (40 chars), HEAD 48b90d24…f579",
+      "evidence": "4/5 checks pass; failing: commit() returns the new commit: commit() -> '28337fe174764a22024443a1853cbe80ed0d9e6c' (40 chars), HEAD 28337fe1…8fad",
       "checks": [
         {
           "name": "revparse HEAD in a git-CLI clone",
@@ -596,15 +596,15 @@
         {
           "name": "commit() returns the new commit",
           "ok": false,
-          "detail": "commit() -> '48b90d244e47a52764922edcfdaea449eb8dcc00' (40 chars), HEAD 48b90d24…f579"
+          "detail": "commit() -> '28337fe174764a22024443a1853cbe80ed0d9e6c' (40 chars), HEAD 28337fe1…8fad"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076326",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187912",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:17Z"
+      "checked_at": "2026-12-22T13:00:13Z"
     },
     {
       "schema": 1,
@@ -651,10 +651,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/bundler.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076356",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187815",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:15Z"
+      "checked_at": "2026-12-22T12:59:58Z"
     },
     {
       "schema": 1,
@@ -681,10 +681,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/cargo.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076334",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187787",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:38Z"
+      "checked_at": "2026-12-22T12:59:55Z"
     },
     {
       "schema": 1,
@@ -716,10 +716,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/cargo.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076396",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666188050",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:44Z"
+      "checked_at": "2026-12-22T13:00:29Z"
     },
     {
       "schema": 1,
@@ -746,10 +746,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/cargo.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076442",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187853",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:31Z"
+      "checked_at": "2026-12-22T13:00:05Z"
     },
     {
       "schema": 1,
@@ -781,10 +781,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/cargo.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076380",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187827",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:15Z"
+      "checked_at": "2026-12-22T13:00:16Z"
     },
     {
       "schema": 1,
@@ -831,10 +831,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/composer.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076511",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187923",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:31Z"
+      "checked_at": "2026-12-22T13:00:00Z"
     },
     {
       "schema": 1,
@@ -881,10 +881,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076502",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187864",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:27Z"
+      "checked_at": "2026-12-22T13:00:04Z"
     },
     {
       "schema": 1,
@@ -931,10 +931,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076457",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187845",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:46Z"
+      "checked_at": "2026-12-22T13:00:20Z"
     },
     {
       "schema": 1,
@@ -981,10 +981,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/npm.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076462",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187917",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:51Z"
+      "checked_at": "2026-12-22T13:00:24Z"
     },
     {
       "schema": 1,
@@ -1026,10 +1026,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/pip.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076555",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187942",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:53Z"
+      "checked_at": "2026-12-22T13:00:31Z"
     },
     {
       "schema": 1,
@@ -1086,10 +1086,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/pnpm.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076525",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666188184",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:40Z"
+      "checked_at": "2026-12-22T13:00:33Z"
     },
     {
       "schema": 1,
@@ -1136,10 +1136,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/pnpm.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076549",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666188063",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:50Z"
+      "checked_at": "2026-12-22T13:00:37Z"
     },
     {
       "schema": 1,
@@ -1176,10 +1176,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/poetry.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076569",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666188133",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:59Z"
+      "checked_at": "2026-12-22T13:00:37Z"
     },
     {
       "schema": 1,
@@ -1206,10 +1206,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/swift-package-manager.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076650",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666188258",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:04Z"
+      "checked_at": "2026-12-22T13:00:40Z"
     },
     {
       "schema": 1,
@@ -1241,10 +1241,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/uv.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076505",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666187935",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:45Z"
+      "checked_at": "2026-12-22T13:00:24Z"
     },
     {
       "schema": 1,
@@ -1276,10 +1276,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/uv.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076541",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666188320",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:49Z"
+      "checked_at": "2026-12-22T13:00:27Z"
     },
     {
       "schema": 1,
@@ -1311,10 +1311,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/uv.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405076598",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666188262",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:53Z"
+      "checked_at": "2026-12-22T13:00:33Z"
     },
     {
       "schema": 1,
@@ -1341,10 +1341,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/yarn.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405078584",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666191825",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:48Z"
+      "checked_at": "2026-12-22T13:00:30Z"
     },
     {
       "schema": 1,
@@ -1371,10 +1371,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/packaging/yarn.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405078935",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666191726",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:07Z"
+      "checked_at": "2026-12-22T13:00:41Z"
     },
     {
       "schema": 1,
@@ -1401,10 +1401,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405078991",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666191888",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:57Z"
+      "checked_at": "2026-12-22T13:00:39Z"
     },
     {
       "schema": 1,
@@ -1433,10 +1433,10 @@
         "https://github.com/orgs/community/discussions/214481"
       ],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079229",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666191986",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:15Z"
+      "checked_at": "2026-12-22T13:00:51Z"
     },
     {
       "schema": 1,
@@ -1458,10 +1458,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079297",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666192060",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:01Z"
+      "checked_at": "2026-12-22T13:00:45Z"
     },
     {
       "schema": 1,
@@ -1473,7 +1473,7 @@
       "subject_version": "hatch-vcs 0.5.0 / hatchling 1.33.0",
       "status": "pass",
       "tested": "Builds a wheel of a tiny hatchling + hatch-vcs project in a new SHA-256 repo (tag v1.0.0, then one more commit) and checks the wheel version carries the commit prefix.",
-      "evidence": "All 2 checks pass: wheel builds (exit 0 ); wheel version is 1.0.1.dev1+g<prefix of the 64-char HEAD> (hprobe-1.0.1.dev1+gccbf31fd2-py2.py3-none-any.whl (HEAD ccbf31fd…0bd2))",
+      "evidence": "All 2 checks pass: wheel builds (exit 0 ); wheel version is 1.0.1.dev1+g<prefix of the 64-char HEAD> (hprobe-1.0.1.dev1+g799b4745b-py2.py3-none-any.whl (HEAD 799b4745…d0b1))",
       "checks": [
         {
           "name": "wheel builds",
@@ -1483,15 +1483,15 @@
         {
           "name": "wheel version is 1.0.1.dev1+g<prefix of the 64-char HEAD>",
           "ok": true,
-          "detail": "hprobe-1.0.1.dev1+gccbf31fd2-py2.py3-none-any.whl (HEAD ccbf31fd…0bd2)"
+          "detail": "hprobe-1.0.1.dev1+g799b4745b-py2.py3-none-any.whl (HEAD 799b4745…d0b1)"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079620",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666192104",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:02Z"
+      "checked_at": "2026-12-22T13:00:42Z"
     },
     {
       "schema": 1,
@@ -1503,12 +1503,12 @@
       "subject_version": "husky 9.1.7 / lint-staged 17.7.1",
       "status": "pass",
       "tested": "In a fresh clone of the SHA-256 pkg repo, installs Husky and lint-staged, adds a pre-commit hook running lint-staged with a file-rewriting task, commits, and checks the hook ran and the commit landed.",
-      "evidence": "All 3 checks pass: git commit through the Husky hook (exit 0 , HEAD 90631087…776a); lint-staged rewrote the staged file inside the commit (probe linted ); working tree clean after lint-staged",
+      "evidence": "All 3 checks pass: git commit through the Husky hook (exit 0 , HEAD 7c5ee1b5…156c); lint-staged rewrote the staged file inside the commit (probe linted ); working tree clean after lint-staged",
       "checks": [
         {
           "name": "git commit through the Husky hook",
           "ok": true,
-          "detail": "exit 0 , HEAD 90631087…776a"
+          "detail": "exit 0 , HEAD 7c5ee1b5…156c"
         },
         {
           "name": "lint-staged rewrote the staged file inside the commit",
@@ -1523,10 +1523,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/local-tools/husky.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079601",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666192111",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:06Z"
+      "checked_at": "2026-12-22T13:00:40Z"
     },
     {
       "schema": 1,
@@ -1538,7 +1538,7 @@
       "subject_version": "2.3.3",
       "status": "pass",
       "tested": "In a fresh clone of the SHA-256 pkg repo, installs lefthook, configures a pre-commit command over staged files, commits, and checks the hook ran and the commit landed.",
-      "evidence": "All 3 checks pass: lefthook install (› sync hooks: pre-commit); git commit through the lefthook hook (exit 0 , HEAD 3d35fc63…d97a); hook ran on the staged file (lefthook saw probe.txt)",
+      "evidence": "All 3 checks pass: lefthook install (› sync hooks: pre-commit); git commit through the lefthook hook (exit 0 , HEAD 9831f851…52fe); hook ran on the staged file (lefthook saw probe.txt)",
       "checks": [
         {
           "name": "lefthook install",
@@ -1548,7 +1548,7 @@
         {
           "name": "git commit through the lefthook hook",
           "ok": true,
-          "detail": "exit 0 , HEAD 3d35fc63…d97a"
+          "detail": "exit 0 , HEAD 9831f851…52fe"
         },
         {
           "name": "hook ran on the staged file",
@@ -1558,10 +1558,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/local-tools/lefthook.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079611",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666192189",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:00:58Z"
+      "checked_at": "2026-12-22T13:01:00Z"
     },
     {
       "schema": 1,
@@ -1598,10 +1598,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/local-tools/pre-commit.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079603",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666192125",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:18Z"
+      "checked_at": "2026-12-22T13:01:02Z"
     },
     {
       "schema": 1,
@@ -1633,10 +1633,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/local-tools/pre-commit.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079583",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666192586",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:16Z"
+      "checked_at": "2026-12-22T13:00:54Z"
     },
     {
       "schema": 1,
@@ -1663,10 +1663,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/local-tools/pre-commit.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405081048",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666194641",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:10Z"
+      "checked_at": "2026-12-22T13:00:54Z"
     },
     {
       "schema": 1,
@@ -1678,7 +1678,7 @@
       "subject_version": "4.7.0",
       "status": "pass",
       "tested": "Inside a fresh clone of the SHA-256 pkg repo, installs pre-commit hooks (a local hook and pre-commit-hooks from a SHA-1 repo), runs them on all files and through git commit.",
-      "evidence": "All 4 checks pass: pre-commit install (pre-commit installed at .git/hooks/pre-commit); pre-commit run --all-files (exit 0 ); git commit runs the hook and succeeds (exit 0, HEAD 13f07608…4ad5); pre-commit run --from-ref <64-char> --to-ref HEAD (exit 0 )",
+      "evidence": "All 4 checks pass: pre-commit install (pre-commit installed at .git/hooks/pre-commit); pre-commit run --all-files (exit 0 ); git commit runs the hook and succeeds (exit 0, HEAD ed561ceb…2a04); pre-commit run --from-ref <64-char> --to-ref HEAD (exit 0 )",
       "checks": [
         {
           "name": "pre-commit install",
@@ -1693,7 +1693,7 @@
         {
           "name": "git commit runs the hook and succeeds",
           "ok": true,
-          "detail": "exit 0, HEAD 13f07608…4ad5"
+          "detail": "exit 0, HEAD ed561ceb…2a04"
         },
         {
           "name": "pre-commit run --from-ref <64-char> --to-ref HEAD",
@@ -1703,10 +1703,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/local-tools/pre-commit.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405081268",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666195128",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:16Z"
+      "checked_at": "2026-12-22T13:00:53Z"
     },
     {
       "schema": 1,
@@ -1738,10 +1738,10 @@
       ],
       "upstream": [],
       "qnighy": "categories/local-tools/semantic-release.md",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405081638",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666195439",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:16Z"
+      "checked_at": "2026-12-22T13:00:53Z"
     },
     {
       "schema": 1,
@@ -1773,10 +1773,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405081695",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666195615",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T06:01:08Z"
+      "checked_at": "2026-12-22T13:00:51Z"
     }
   ]
 }
