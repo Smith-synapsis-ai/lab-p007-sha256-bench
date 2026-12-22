@@ -264,3 +264,18 @@ def test_build_site_with_no_data_says_first_results_due(tmp_path):
     build_site.build(str(tmp_path), str(tmp_path / "_site"))
     page = (tmp_path / "_site" / "index.html").read_text()
     assert page.count("First results due") == 2
+
+
+def test_terminal_colour_codes_are_stripped(repo):
+    env = load("tools.json")
+    env["results"][0]["evidence"] = "exit 1 \x1b[91m\u27a4\x1b[39m YN0001: \x1b[38;5;173mfixture\x1b[39m\x1b"
+    write_env(repo / "data" / "raw" / "tools.json", env)
+    m = run(repo)
+    ev = next(r for r in m["results"] if r["id"] == env["results"][0]["id"])["evidence"]
+    assert ev == "exit 1 \u27a4 YN0001: fixture"
+    ET.parse(repo / "feed.xml")
+    # an old dirty change log cannot break the feed either
+    dirty = [{"entry_id": "tag:x,2026:1", "at": "2026-12-22T00:00:00Z", "id": "tool/x", "name": "x", "kind": "tool",
+              "subject_version": "1", "from": None, "to": "fail", "evidence": "\x1b[91mred\x1b[39m", "tested": "t",
+              "run_url": "https://github.com/x"}]
+    ET.fromstring(C.feed_xml(dirty, "2026-12-22T06:00:00Z"))

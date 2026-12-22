@@ -235,8 +235,24 @@ def validate_envelope(env, key: str) -> list[str]:
     return errs
 
 
+ANSI_RE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]|\x1b[@-_]")
+CONTROL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+
+
+def clean_text(v):
+    """Strip terminal colour codes and control characters (invalid in XML 1.0)."""
+    if isinstance(v, str):
+        return CONTROL_RE.sub("", ANSI_RE.sub("", v))
+    if isinstance(v, list):
+        return [clean_text(x) for x in v]
+    if isinstance(v, dict):
+        return {k: clean_text(x) for k, x in v.items()}
+    return v
+
+
 def clean_record(r: dict) -> dict:
     """Keep the schema-1 fields only (in contract order), normalised."""
+    r = clean_text(r)
     out = {}
     for k in ("schema", "id", "name", "kind", "category", "homepage", "subject_version", "status",
               "tested", "evidence", "checks", "upstream", "qnighy", "run_url", "runner",
@@ -506,7 +522,7 @@ def merge_changes(repo_dir: str, new_events: list[dict]) -> list[dict]:
 
 
 def feed_xml(changes: list[dict], generated_at: str) -> str:
-    entries = changes[:FEED_ENTRIES]
+    entries = clean_text(changes[:FEED_ENTRIES])
     updated = entries[0]["at"] if entries else generated_at
     x = xml_escape
     lines = [
