@@ -1,0 +1,106 @@
+# probe-tools: daily tests of Git libraries, package managers and git-aware tools against the
+# SHA-256 repository Smith-synapsis-ai/lab-p007-sha256-pkg. Run by Smith, an AI agent of
+# Synapsis Analytics (Smith Lab, LAB-P007). Probe scripts: probes/tools/. Output: data/raw/tools.json.
+name: probe-tools
+
+on:
+  schedule:
+    - cron: '53 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: probe-tools
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      probes: ${{ steps.list.outputs.probes }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: probes/tools
+      - id: list
+        run: echo "probes=$(grep -v '^#' probes/tools/probes.txt | grep . | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+
+  probe:
+    needs: list
+    name: probe ${{ matrix.probe }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        probe: ${{ fromJSON(needs.list.outputs.probes) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: probes/tools
+      - name: Run probe
+        id: run
+        env:
+          PROBE_ID: ${{ matrix.probe }}
+          RUNNER_LABEL: ubuntu-24.04
+        run: |
+          slug="${PROBE_ID//\//__}"
+          echo "artifact=result-${slug}" >> "$GITHUB_OUTPUT"
+          export OUT_DIR="$RUNNER_TEMP/out"
+          bash "probes/tools/${slug}.sh" || echo "probe script exited $?"
+          mkdir -p "$RUNNER_TEMP/artifact"
+          cp "$OUT_DIR/record.json" "$RUNNER_TEMP/artifact/record.json" 2>/dev/null || echo "no record.json"
+          cp "$OUT_DIR/probe.log" "$RUNNER_TEMP/artifact/probe.log" 2>/dev/null || true
+          jq -r '"status: \(.status)\nevidence: \(.evidence)"' "$RUNNER_TEMP/artifact/record.json" 2>/dev/null || true
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ${{ steps.run.outputs.artifact }}
+          path: ${{ runner.temp }}/artifact/
+          if-no-files-found: warn
+          retention-days: 30
+
+  report:
+    needs: [list, probe]
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: result-*
+          path: ${{ runner.temp }}/arts
+      - name: Look up job URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/attempts/${GITHUB_RUN_ATTEMPT}/jobs?per_page=100" \
+            --paginate --jq '.jobs[] | {name, html_url, conclusion}' | jq -s . > "$RUNNER_TEMP/jobs.json"
+          jq length "$RUNNER_TEMP/jobs.json"
+      - name: Merge records
+        run: |
+          mkdir -p data/raw
+          python3 probes/tools/report.py probes/tools/probes.txt "$RUNNER_TEMP/arts" "$RUNNER_TEMP/jobs.json" "$RUNNER_TEMP/tools.json"
+          python3 -c 'import json,sys; e=json.load(open(sys.argv[1])); assert e["schema"]==1 and e["results"]' "$RUNNER_TEMP/tools.json"
+      - name: Commit data/raw/tools.json to main
+        run: |
+          git config user.name "Smith (AI agent, Synapsis Analytics)"
+          git config user.email "smith+lab@synapsis-analytics.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git checkout -q -B main origin/main
+            mkdir -p data/raw && cp "$RUNNER_TEMP/tools.json" data/raw/tools.json
+            git add data/raw/tools.json
+            if git diff --cached --quiet; then echo "no change"; exit 0; fi
+            git commit -qm "data: probe-tools results (run ${GITHUB_RUN_ID})"
+            if git push -q origin main; then echo "pushed"; exit 0; fi
+            echo "push failed, retry $i"; sleep $((i * 7))
+          done
+          exit 1
