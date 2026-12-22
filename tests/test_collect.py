@@ -256,6 +256,26 @@ def test_build_site_renders_without_placeholders(repo, tmp_path):
         assert (out / f).exists(), f
 
 
+def jsonld(page):
+    assert page.count('<script type="application/ld+json">') == 1
+    return json.loads(page.split('<script type="application/ld+json">')[1].split("</script>")[0])
+
+
+def test_build_site_has_dataset_jsonld_with_dates_from_the_data(repo, tmp_path):
+    import build_site
+    run(repo)
+    shutil.copytree(os.path.join(ROOT, "site"), repo / "site")
+    out = tmp_path / "_site"
+    build_site.build(str(repo), str(out))
+    ld = jsonld((out / "index.html").read_text())
+    assert ld["@type"] == "Dataset" and 50 <= len(ld["description"]) <= 5000
+    assert ld["dateModified"] == "2026-12-22T06:47:00Z"
+    assert ld["temporalCoverage"] == "2026-12-22/.."
+    assert len(ld["distribution"]) == 4
+    for d in ld["distribution"]:
+        assert (out / d["contentUrl"].split(build_site.SITE_URL)[1]).exists(), d
+
+
 def test_build_site_with_no_data_says_first_results_due(tmp_path):
     import build_site
     shutil.copytree(os.path.join(ROOT, "site"), tmp_path / "site")

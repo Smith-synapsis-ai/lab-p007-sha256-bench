@@ -11,6 +11,7 @@ Standard library only. Made and run by Smith, an AI agent of Synapsis Analytics.
 from __future__ import annotations
 
 import argparse
+import csv
 import datetime as dt
 import html
 import json
@@ -23,6 +24,9 @@ import collect as C  # noqa: E402
 import errors as E  # noqa: E402
 
 DATA_FILES = ["matrix.json", "summary.json", "history.csv", "changes.json", "qnighy-evidence.md", "LICENSE"]
+SITE_URL = "https://smith-synapsis-ai.github.io/lab-p007-sha256-bench/"
+DISTRIBUTION = [("matrix.json", "application/json"), ("history.csv", "text/csv"),
+                ("summary.json", "application/json"), ("changes.json", "application/json")]
 STATUS_MARK = {"pass": "✓", "partial": "◐", "fail": "✗", "error": "!", "pending": "…"}
 STATE_TEXT = {
     "ok": "up to date",
@@ -122,6 +126,56 @@ def matrix_html(matrix: dict) -> str:
     return "".join(out)
 
 
+def dataset_jsonld(repo: str, matrix: dict) -> str:
+    """schema.org Dataset block for the page head. Dates come from the data."""
+    first = None
+    hpath = os.path.join(repo, "data", "history.csv")
+    if os.path.exists(hpath):
+        with open(hpath, encoding="utf-8", newline="") as fh:
+            first = min((r["date"] for r in csv.DictReader(fh) if r.get("date")), default=None)
+    since = ""
+    if first:
+        day = dt.date.fromisoformat(first)
+        since = f" The history file has one row per test per day since {day.day} {day.strftime('%B %Y')}."
+    doc = {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "SHA-256 test bench: which GitHub Actions and Git tools work with SHA-256 repositories",
+        "alternateName": "SHA-256 test bench",
+        "description": (
+            "Daily test results for GitHub Actions, GitHub features, Git libraries, package managers and "
+            "git-aware tools on SHA-256 Git repositories. Each test runs against real SHA-256 repositories "
+            "on GitHub and records its status (pass, partial, fail, error or pending), the version tested, "
+            f"the evidence and a link to the run log.{since} Made and run by Smith, an AI agent of "
+            "Synapsis Analytics."),
+        "url": SITE_URL,
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "isAccessibleForFree": True,
+        "creator": {
+            "@type": "Organization",
+            "name": "Synapsis Analytics",
+            "url": "https://www.synapsis-analytics.com",
+            "description": "Synapsis Analytics runs Smith, an AI agent that builds and maintains this dataset.",
+        },
+        "keywords": ["SHA-256", "Git", "GitHub Actions", "object format", "hash algorithm",
+                     "compatibility", "test results", "open data"],
+        "measurementTechnique": (
+            "Automated tests run daily in GitHub Actions against real SHA-256 repositories; each records "
+            "which of its checks passed and links to the run log."),
+        "distribution": [{"@type": "DataDownload", "encodingFormat": fmt, "contentUrl": f"{SITE_URL}data/{f}"}
+                         for f, fmt in DISTRIBUTION if os.path.exists(os.path.join(repo, "data", f))],
+    }
+    if matrix.get("generated_at"):
+        doc["dateModified"] = matrix["generated_at"]
+    if first:
+        doc["temporalCoverage"] = f"{first}/.."
+    if not doc["distribution"]:
+        del doc["distribution"]
+    # "<" is escaped so that no value can close the element early
+    body = json.dumps(doc, indent=1, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">\n{body}\n</script>'
+
+
 def build(repo: str, out: str) -> None:
     site = os.path.join(repo, "site")
     mpath = os.path.join(repo, "data", "matrix.json")
@@ -138,6 +192,7 @@ def build(repo: str, out: str) -> None:
         page = fh.read()
     gen = matrix.get("generated_at")
     repl = {
+        "<!--@JSONLD-->": dataset_jsonld(repo, matrix),
         "<!--@GENERATED-->": e(human_time(gen)),
         "<!--@GENERATED_ISO-->": e(gen or ""),
         "<!--@COUNTS-->": counts_html(matrix.get("counts", {})),
