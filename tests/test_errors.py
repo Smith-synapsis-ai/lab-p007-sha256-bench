@@ -7,6 +7,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "collect"))
+import collect as C  # noqa: E402
 import errors as E  # noqa: E402
 
 LOG = "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/1/job/2"
@@ -123,3 +124,8 @@ def test_every_error_line_in_the_published_matrix_has_an_entry():
     groups, silent = E.collect_errors(m)
     shown = {r["id"] for g in groups for r in g["records"]} | {r["id"] for r in silent}
     assert shown == {r["id"] for r in m["results"] if r["status"] in ("fail", "partial")}
+
+
+def test_workaround_probes_are_not_compared_with_qnighys_entry():
+    assert "agrees" in C.compare_note("fail", "D", "pkg/uv")
+    assert "not a verdict" in C.compare_note("fail", "D", "pkg/uv-git-default-hash")

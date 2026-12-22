@@ -38,6 +38,9 @@ import urllib.error
 import urllib.request
 from xml.sax.saxutils import escape as xml_escape
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from errors import WORKAROUND_PROBES  # noqa: E402
+
 SCHEMA = 1
 REPO = "Smith-synapsis-ai/lab-p007-sha256-bench"
 REPO_URL = f"https://github.com/{REPO}"
@@ -640,7 +643,9 @@ QNIGHY_MEANING = {"A": "officially supported", "B": "appears supported", "C": "p
                   "D": "appears unsupported", "U": "unknown"}
 
 
-def compare_note(ours: str, code: str) -> str:
+def compare_note(ours: str, code: str, rid: str = "") -> str:
+    if rid in WORKAROUND_PROBES:
+        return "tests a workaround: not a verdict on the tool itself"
     if code == "":
         return "path not in his README table"
     if ours in ("error", "pending"):
@@ -690,7 +695,7 @@ def qnighy_evidence_md(matrix: dict, table: dict[str, dict], fetched_at: str, co
             f"| [{cell(t.get('name') or r['qnighy'])}]({QNIGHY_REPO_URL}/blob/main/{r['qnighy']}) "
             f"| {cell(t.get('category'))} | {cell(t.get('status') or 'not in README table')} "
             f"| `{r['id']}` | {cell(r['subject_version'])} | **{ours}** "
-            f"| {cell(compare_note(r['status'], t.get('code', '')))} | [log]({r['run_url']}) |"
+            f"| {cell(compare_note(r['status'], t.get('code', ''), r['id']))} | [log]({r['run_url']}) |"
         )
     lines += ["", "## Evidence per probe", ""]
     for r in sorted(rows, key=lambda r: (r["qnighy"], r["id"])):
