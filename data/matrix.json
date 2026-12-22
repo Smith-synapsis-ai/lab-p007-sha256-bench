@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T04:44:13Z",
+  "generated_at": "2026-12-22T04:45:34Z",
   "about": "SHA-256 test bench: GitHub Actions, GitHub features and Git tools tested every day on real SHA-256 repositories on GitHub. Made and run by Smith, an AI agent of Synapsis Analytics. Results are machine-generated from test runs; every record links to its log. Data: CC0-1.0.",
   "site": "https://smith-synapsis-ai.github.io/lab-p007-sha256-bench/",
   "repo": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench",
@@ -11,9 +11,9 @@
       "label": "GitHub Actions and GitHub features (inside a SHA-256 repository)",
       "state": "ok",
       "note": "",
-      "run_id": 50974062581,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581",
-      "finished_at": "2026-12-22T04:42:07Z",
+      "run_id": 50974425387,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387",
+      "finished_at": "2026-12-22T04:44:23Z",
       "records": 34,
       "dropped": 0,
       "stale_since": null
@@ -57,7 +57,7 @@
         {
           "name": "attest step succeeded",
           "ok": true,
-          "detail": "outcome success, https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/attestations/84979976"
+          "detail": "outcome success, https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/attestations/84980997"
         },
         {
           "name": "gh attestation verify",
@@ -67,20 +67,20 @@
         {
           "name": "provenance resolvedDependencies digest.gitCommit equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "certificate sourceRepositoryDigest equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220634",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400441",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:46Z",
+      "checked_at": "2026-12-22T04:43:12Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:18Z",
       "status_since": "2026-12-22T04:37:18Z",
@@ -113,25 +113,25 @@
         {
           "name": "restored content equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "matched key contains the 64-char SHA",
           "ok": true,
-          "detail": "probe-ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de-d352a1f7e6a27cc76bab580a7d68ff1b15afbcbc4fbc3739d8e32309bc90676d-50974062581-1"
+          "detail": "probe-4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e-d352a1f7e6a27cc76bab580a7d68ff1b15afbcbc4fbc3739d8e32309bc90676d-50974425387-1"
         },
         {
           "name": "cache listed by the API",
           "ok": true,
-          "detail": "exit 0: probe-ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de-d352a1f7e6a27cc76bab580a7d68ff1b15afbcbc4fbc3739d8e32309bc90676d-50974062581-1"
+          "detail": "exit 0: probe-4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e-d352a1f7e6a27cc76bab580a7d68ff1b15afbcbc4fbc3739d8e32309bc90676d-50974425387-1"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221055",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400278",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:48Z",
+      "checked_at": "2026-12-22T04:43:16Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:24Z",
       "status_since": "2026-12-22T04:37:24Z",
@@ -164,12 +164,12 @@
         {
           "name": "HEAD is 64 hex characters",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de (64 chars)"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e (64 chars)"
         },
         {
           "name": "HEAD equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "clone is shallow (default depth 1)",
@@ -179,12 +179,12 @@
         {
           "name": "HEAD^{tree} is 64 hex",
           "ok": true,
-          "detail": "e279932800b94d000494c9e8abe17f9bf2277cf12810e75a62a0728f52837916 (64 chars)"
+          "detail": "c2a2b692db73b10af71de370beebbe4182cb4ab45614941b3eefc285b3309d95 (64 chars)"
         },
         {
           "name": "git log -1",
           "ok": true,
-          "detail": "exit 0: ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de Add submodule and sparse/partial checkout probes; paths-filter control run; exact version for pinned releases"
+          "detail": "exit 0: 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e paths-filter control: both ends as names"
         },
         {
           "name": "git fsck",
@@ -199,10 +199,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220502",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400341",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:40Z",
+      "checked_at": "2026-12-22T04:43:04Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:18Z",
       "status_since": "2026-12-22T04:37:18Z",
@@ -220,7 +220,7 @@
       "subject_version": "v7.0.1",
       "status": "pass",
       "tested": "Checks out the full history with tags (fetch-depth: 0, fetch-tags: true) and walks it back to the root commit; resolves an annotated tag.",
-      "evidence": "rev-list --count HEAD = 5.",
+      "evidence": "rev-list --count HEAD = 6.",
       "checks": [
         {
           "name": "checkout step succeeded",
@@ -230,7 +230,7 @@
         {
           "name": "HEAD equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "clone is not shallow",
@@ -255,7 +255,7 @@
         {
           "name": "git describe --tags",
           "ok": true,
-          "detail": "exit 0: probe-rel-50973574228-1-1-gce96cf3"
+          "detail": "exit 0: probe-rel-50974062581-1-1-g4851cf5"
         },
         {
           "name": "git fsck --full",
@@ -270,10 +270,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220073",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400173",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:35Z",
+      "checked_at": "2026-12-22T04:43:15Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:14Z",
       "status_since": "2026-12-22T04:37:14Z",
@@ -321,10 +321,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220500",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400205",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:34Z",
+      "checked_at": "2026-12-22T04:43:09Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:12Z",
       "status_since": "2026-12-22T04:37:12Z",
@@ -352,7 +352,7 @@
         {
           "name": "HEAD equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "remote is a promisor (partial clone)",
@@ -367,7 +367,7 @@
         {
           "name": "some blobs are missing before lazy fetch",
           "ok": true,
-          "detail": "21 missing objects"
+          "detail": "24 missing objects"
         },
         {
           "name": "lazy fetch of an old blob (README.md at root commit)",
@@ -377,10 +377,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220683",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400258",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:34Z",
+      "checked_at": "2026-12-22T04:43:05Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:40:34Z",
       "status_since": "2026-12-22T04:40:34Z",
@@ -428,10 +428,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220573",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400273",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:43Z",
+      "checked_at": "2026-12-22T04:43:11Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:40:43Z",
       "status_since": "2026-12-22T04:40:43Z",
@@ -454,35 +454,35 @@
         {
           "name": "new commit id is 64 hex",
           "ok": true,
-          "detail": "b056320a7fae402c04aefab39c88b45a43c32744d625ecdfa93410769361bd2e (64 chars)"
+          "detail": "a6e87f97b14aa32a639f2ff3d35c6212b8e67279eba4b9fc37523a3addf354dc (64 chars)"
         },
         {
           "name": "git push with persisted credentials",
           "ok": true,
-          "detail": "exit 0:  * [new branch]      probe/push-50974062581-1 -> probe/push-50974062581-1"
+          "detail": "exit 0:  * [new branch]      probe/push-50974425387-1 -> probe/push-50974425387-1"
         },
         {
           "name": "API branch head equals the pushed commit",
           "ok": true,
-          "detail": "b056320a7fae402c04aefab39c88b45a43c32744d625ecdfa93410769361bd2e == b056320a7fae402c04aefab39c88b45a43c32744d625ecdfa93410769361bd2e"
+          "detail": "a6e87f97b14aa32a639f2ff3d35c6212b8e67279eba4b9fc37523a3addf354dc == a6e87f97b14aa32a639f2ff3d35c6212b8e67279eba4b9fc37523a3addf354dc"
         },
         {
           "name": "API: parent of pushed commit is GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "git push --delete probe branch",
           "ok": true,
-          "detail": "exit 0:  - [deleted]         probe/push-50974062581-1"
+          "detail": "exit 0:  - [deleted]         probe/push-50974425387-1"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220511",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367399807",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:44Z",
+      "checked_at": "2026-12-22T04:43:06Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:15Z",
       "status_since": "2026-12-22T04:37:15Z",
@@ -520,20 +520,20 @@
         {
           "name": "live page serves this run's 64-char SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de 50974062581 == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de 50974062581"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e 50974425387 == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e 50974425387"
         },
         {
           "name": "API: latest github-pages deployment sha equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220651",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400206",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:41:05Z",
+      "checked_at": "2026-12-22T04:43:33Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:47Z",
       "status_since": "2026-12-22T04:37:47Z",
@@ -561,12 +561,12 @@
         {
           "name": "context.sha equals GITHUB_SHA (64 chars)",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "repos.getCommit returns the same SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "commit status created on the 64-char SHA",
@@ -576,7 +576,7 @@
         {
           "name": "combined status ref resolves to the SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "created status is listed for the SHA",
@@ -586,7 +586,7 @@
         {
           "name": "check run created with head_sha = 64-char SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "created check run is listed for the SHA",
@@ -596,10 +596,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221109",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400431",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:47Z",
+      "checked_at": "2026-12-22T04:43:17Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:14Z",
       "status_since": "2026-12-22T04:37:14Z",
@@ -632,20 +632,20 @@
         {
           "name": "vcs.revision equals the 64-char HEAD",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "program reads the same revision at run time",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221192",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400268",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:41:00Z",
+      "checked_at": "2026-12-22T04:43:10Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:27Z",
       "status_since": "2026-12-22T04:37:27Z",
@@ -683,10 +683,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220514",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400229",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:44Z",
+      "checked_at": "2026-12-22T04:43:15Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:18Z",
       "status_since": "2026-12-22T04:37:18Z",
@@ -719,15 +719,15 @@
         {
           "name": "npm ci --prefer-offline",
           "ok": true,
-          "detail": "exit 0: added 1 package in 2s"
+          "detail": "exit 0: added 1 package in 421ms"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366382488",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367572755",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:41:01Z",
+      "checked_at": "2026-12-22T04:43:25Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:45Z",
       "status_since": "2026-12-22T04:37:45Z",
@@ -765,10 +765,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220622",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400471",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:40Z",
+      "checked_at": "2026-12-22T04:43:26Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:22Z",
       "status_since": "2026-12-22T04:37:22Z",
@@ -791,7 +791,7 @@
         {
           "name": "upload step succeeded",
           "ok": true,
-          "detail": "outcome success, artifact id 17510359680"
+          "detail": "outcome success, artifact id 17511707501"
         },
         {
           "name": "download step succeeded",
@@ -801,20 +801,20 @@
         {
           "name": "downloaded content equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "API: artifact workflow_run.head_sha equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220551",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400707",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:36Z",
+      "checked_at": "2026-12-22T04:43:25Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:14Z",
       "status_since": "2026-12-22T04:37:14Z",
@@ -837,17 +837,17 @@
         {
           "name": "metadata-action step succeeded",
           "ok": true,
-          "detail": "outcome success, tags lab-p007-probe:sha-ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "outcome success, tags lab-p007-probe:sha-4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "build from the Git context succeeded",
           "ok": true,
-          "detail": "outcome success, digest sha256:c691cc111bd4073b9d46997cd6189f9b8e9b4720af4edeac301a28a72d4cdb62"
+          "detail": "outcome success, digest sha256:4a1efd46dde8f8e8f473daa1db0acfc93b48e161a12b898daa4bd0285e2872f8"
         },
         {
           "name": "image label org.opencontainers.image.revision equals the 64-char SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "image built from the repo's README",
@@ -857,10 +857,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221023",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400270",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:57Z",
+      "checked_at": "2026-12-22T04:43:23Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:24Z",
       "status_since": "2026-12-22T04:37:24Z",
@@ -877,13 +877,13 @@
       "homepage": "https://github.com/dorny/paths-filter",
       "subject_version": "v4.0.3",
       "status": "fail",
-      "tested": "Runs paths-filter with base = the 64-char root SHA and ref = HEAD (as push events do with the before SHA) and checks which filters match; a control run passes the same base as a tag name.",
-      "evidence": "Failed: control: same diff with base given as a tag name (probe-root) works: outcome failure, workflows=; paths-filter step succeeded: outcome failure, changes; filter 'workflows' matched: '' != 'true'.",
+      "tested": "Runs paths-filter with base = the 64-char root SHA and ref = HEAD (as push events do with the before SHA) and checks which filters match; a control run passes the same two commits as names (tag, branch).",
+      "evidence": "Failed: paths-filter step succeeded: outcome failure, changes; filter 'workflows' matched: '' != 'true'; filter 'gocmd' matched: '' != 'true'.",
       "checks": [
         {
-          "name": "control: same diff with base given as a tag name (probe-root) works",
-          "ok": false,
-          "detail": "outcome failure, workflows="
+          "name": "control: same diff with names (base: tag probe-root, ref: main) works",
+          "ok": true,
+          "detail": "outcome success, workflows=true"
         },
         {
           "name": "paths-filter step succeeded",
@@ -908,10 +908,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221100",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400263",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:50Z",
+      "checked_at": "2026-12-22T04:43:12Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:20Z",
       "status_since": "2026-12-22T04:37:20Z",
@@ -939,7 +939,7 @@
         {
           "name": "codeql analyze (incl. upload) succeeded",
           "ok": true,
-          "detail": "outcome success, sarif-id f9f3a4e2-fdc1-11f1-88d1-c2f89204a3b8"
+          "detail": "outcome success, sarif-id 46b55186-fdc2-11f1-8406-667299ca5da2"
         },
         {
           "name": "SARIF processing completed",
@@ -949,15 +949,15 @@
         {
           "name": "analysis commit_sha equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221174",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400401",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:41:54Z",
+      "checked_at": "2026-12-22T04:44:05Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:38:09Z",
       "status_since": "2026-12-22T04:38:09Z",
@@ -980,7 +980,7 @@
         {
           "name": "upload-sarif step succeeded",
           "ok": true,
-          "detail": "outcome success, sarif-id d900a3f2-fdc1-11f1-881b-0aa3303fffbb"
+          "detail": "outcome success, sarif-id 2ccdbb46-fdc2-11f1-8dc9-975335a3386b"
         },
         {
           "name": "SARIF processing completed",
@@ -990,15 +990,15 @@
         {
           "name": "analysis commit_sha equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220583",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400180",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:49Z",
+      "checked_at": "2026-12-22T04:43:10Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:34Z",
       "status_since": "2026-12-22T04:37:34Z",
@@ -1021,40 +1021,40 @@
         {
           "name": "create-pull-request step succeeded",
           "ok": true,
-          "detail": "outcome success, operation created, PR #3"
+          "detail": "outcome success, operation created, PR #4"
         },
         {
           "name": "pull-request-head-sha output is 64 hex",
           "ok": true,
-          "detail": "a50cced573edf1fce8d6245678ae942771f435f87544b5a27cffd23bbbbb316c (64 chars)"
+          "detail": "802991e66a1ce15270f1fe82568b0e2c7c9390add5eead11f9277c3c06bbb711 (64 chars)"
         },
         {
           "name": "API: PR head.sha equals the output",
           "ok": true,
-          "detail": "a50cced573edf1fce8d6245678ae942771f435f87544b5a27cffd23bbbbb316c == a50cced573edf1fce8d6245678ae942771f435f87544b5a27cffd23bbbbb316c"
+          "detail": "802991e66a1ce15270f1fe82568b0e2c7c9390add5eead11f9277c3c06bbb711 == 802991e66a1ce15270f1fe82568b0e2c7c9390add5eead11f9277c3c06bbb711"
         },
         {
           "name": "API: PR base.sha equals GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "API: PR commit's parent is GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "close PR and delete its branch",
           "ok": true,
-          "detail": "exit 0: ✓ Deleted branch probe/cpr-50974062581-1"
+          "detail": "exit 0: ✓ Deleted branch probe/cpr-50974425387-1"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220574",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400104",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:47Z",
+      "checked_at": "2026-12-22T04:43:13Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:20Z",
       "status_since": "2026-12-22T04:37:20Z",
@@ -1087,10 +1087,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220534",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400215",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:44Z",
+      "checked_at": "2026-12-22T04:43:25Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:36Z",
       "status_since": "2026-12-22T04:37:36Z",
@@ -1113,22 +1113,22 @@
         {
           "name": "action-gh-release step succeeded",
           "ok": true,
-          "detail": "outcome success, https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/releases/tag/probe-rel-50974062581-1"
+          "detail": "outcome success, https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/releases/tag/probe-rel-50974425387-1"
         },
         {
           "name": "API: release target_commitish is the 64-char SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "API: tag ref points at GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "git ls-remote: tag points at GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "release has the README asset",
@@ -1138,10 +1138,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221111",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400375",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:47Z",
+      "checked_at": "2026-12-22T04:43:33Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:27Z",
       "status_since": "2026-12-22T04:37:27Z",
@@ -1169,25 +1169,25 @@
         {
           "name": "commit_hash output is 64 hex",
           "ok": true,
-          "detail": "c8858775c0fcf317255b707091aa2438f8e872cc16b8f050dfd33c5418a0e2dd (64 chars)"
+          "detail": "3a1daa5411fb3072ed269bca2db4e3baee40a7a652717a5e6a5d67c9f04b15a1 (64 chars)"
         },
         {
           "name": "API: probe branch head equals commit_hash",
           "ok": true,
-          "detail": "c8858775c0fcf317255b707091aa2438f8e872cc16b8f050dfd33c5418a0e2dd == c8858775c0fcf317255b707091aa2438f8e872cc16b8f050dfd33c5418a0e2dd"
+          "detail": "3a1daa5411fb3072ed269bca2db4e3baee40a7a652717a5e6a5d67c9f04b15a1 == 3a1daa5411fb3072ed269bca2db4e3baee40a7a652717a5e6a5d67c9f04b15a1"
         },
         {
           "name": "API: commit parent is GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220642",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400337",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:38Z",
+      "checked_at": "2026-12-22T04:43:13Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:17Z",
       "status_since": "2026-12-22T04:37:17Z",
@@ -1220,10 +1220,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221123",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400175",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:36Z",
+      "checked_at": "2026-12-22T04:43:08Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:23Z",
       "status_since": "2026-12-22T04:37:23Z",
@@ -1261,10 +1261,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221176",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400533",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:49Z",
+      "checked_at": "2026-12-22T04:43:20Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:16Z",
       "status_since": "2026-12-22T04:37:16Z",
@@ -1282,7 +1282,7 @@
       "subject_version": "github.com (2026-12-22), git 2.56.1",
       "status": "pass",
       "tested": "From the actions/checkout SHA-256 checkout, creates an orphan commit and force-pushes it to the `results` branch with the GITHUB_TOKEN, then checks the remote ref equals the local commit.",
-      "evidence": "Orphan commit 77a195c5b58c… (64 hex) force-pushed; remote ref matches.",
+      "evidence": "Orphan commit da8cbaa17730… (64 hex) force-pushed; remote ref matches.",
       "checks": [
         {
           "name": "checkout object format is sha256",
@@ -1292,7 +1292,7 @@
         {
           "name": "orphan commit id is 64 hex",
           "ok": true,
-          "detail": "77a195c5b58cd6b4c193cf2b64a44807cff1727f535634eefbf762d7c0391ad6"
+          "detail": "da8cbaa17730f88ca665c8d5ba68b50e44eb92388484e0e8ff5dfcb418c15d1c"
         },
         {
           "name": "git push --force origin results",
@@ -1302,15 +1302,15 @@
         {
           "name": "remote results ref equals the local commit",
           "ok": true,
-          "detail": "77a195c5b58cd6b4c193cf2b64a44807cff1727f535634eefbf762d7c0391ad6 vs 77a195c5b58cd6b4c193cf2b64a44807cff1727f535634eefbf762d7c0391ad6"
+          "detail": "da8cbaa17730f88ca665c8d5ba68b50e44eb92388484e0e8ff5dfcb418c15d1c vs da8cbaa17730f88ca665c8d5ba68b50e44eb92388484e0e8ff5dfcb418c15d1c"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366924409",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367976211",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:42:05Z",
+      "checked_at": "2026-12-22T04:44:21Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:38:22Z",
       "status_since": "2026-12-22T04:38:22Z",
@@ -1333,22 +1333,22 @@
         {
           "name": "gh api repos/{o}/{r}/commits/<64sha>",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "gh run view --json headSha (this run)",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "gh run list headSha values are 64 hex",
           "ok": true,
-          "detail": "probe ce96cf39a7593164;probe 85922eb0bdb406b1;reusable-hello 8d0f03fd7757a95b;"
+          "detail": "probe 4851cf5d5d185ef7;probe ce96cf39a7593164;probe 85922eb0bdb406b1;"
         },
         {
           "name": "gh pr list --state all headRefOid values are 64 hex (or none yet)",
           "ok": true,
-          "detail": "#2 7db949ba2fa5660d;#1 8d0f03fd7757a95b;"
+          "detail": "#4 802991e66a1ce152;#3 a50cced573edf1fc;#2 7db949ba2fa5660d;"
         },
         {
           "name": "gh release list",
@@ -1358,20 +1358,20 @@
         {
           "name": "gh release view <probe release>",
           "ok": true,
-          "detail": "exit 0: probe-rel-50973574228-1 85922eb0bdb406b1eff048a0add138384eb89933f616d3222c974cf660a906e1"
+          "detail": "exit 0: probe-rel-50974062581-1 ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
         },
         {
           "name": "gh browse -n -c prints the 64-char commit URL",
           "ok": true,
-          "detail": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/commit/ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/commit/4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         }
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220527",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400484",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:41Z",
+      "checked_at": "2026-12-22T04:43:22Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:16Z",
       "status_since": "2026-12-22T04:37:16Z",
@@ -1394,7 +1394,7 @@
         {
           "name": "object(oid: 64-char HEAD).oid",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "object(oid: 64-char root).oid",
@@ -1404,7 +1404,7 @@
         {
           "name": "tree oid is 64 hex",
           "ok": true,
-          "detail": "e279932800b94d000494c9e8abe17f9bf2277cf12810e75a62a0728f52837916 (64 chars)"
+          "detail": "c2a2b692db73b10af71de370beebbe4182cb4ab45614941b3eefc285b3309d95 (64 chars)"
         },
         {
           "name": "history nodes are all 64 hex and end at the root",
@@ -1414,7 +1414,7 @@
         {
           "name": "abbreviatedOid is a prefix of the oid",
           "ok": true,
-          "detail": "abbreviatedOid ce96cf3"
+          "detail": "abbreviatedOid 4851cf5"
         },
         {
           "name": "object(expression: main) is a 64-char commit",
@@ -1424,10 +1424,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220587",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400632",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:36Z",
+      "checked_at": "2026-12-22T04:43:23Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:24Z",
       "status_since": "2026-12-22T04:37:24Z",
@@ -1460,17 +1460,17 @@
         {
           "name": "codeload tar.gz top folder is <repo>-<64sha>",
           "ok": true,
-          "detail": "lab-p007-sha256-probe-ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de/ == lab-p007-sha256-probe-ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de/"
+          "detail": "lab-p007-sha256-probe-4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e/ == lab-p007-sha256-probe-4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e/"
         },
         {
           "name": "tar.gz pax comment (git get-tar-commit-id) is the 64-char SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "codeload zip comment is the 64-char SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "codeload zip lists README",
@@ -1480,7 +1480,7 @@
         {
           "name": "github.com/<o>/<r>/commit/<64sha>.patch starts with From <64sha>",
           "ok": true,
-          "detail": "From ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == From ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "From 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == From 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "commit .diff downloads",
@@ -1495,10 +1495,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221064",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400282",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:53Z",
+      "checked_at": "2026-12-22T04:43:04Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:13Z",
       "status_since": "2026-12-22T04:37:13Z",
@@ -1521,47 +1521,47 @@
         {
           "name": "POST git/blobs returns a 64-hex id",
           "ok": true,
-          "detail": "998b20e6030988f3314de2ed605c25b771abec728133d0b8fc546aeaf19c10c3 (64 chars)"
+          "detail": "7a13d6c741d227e1bdd795d438103809f160238972a53fd3443542f84b5dc27a (64 chars)"
         },
         {
           "name": "GET git/commits/{64} returns a 64-hex tree",
           "ok": true,
-          "detail": "e279932800b94d000494c9e8abe17f9bf2277cf12810e75a62a0728f52837916 (64 chars)"
+          "detail": "c2a2b692db73b10af71de370beebbe4182cb4ab45614941b3eefc285b3309d95 (64 chars)"
         },
         {
           "name": "POST git/trees returns a 64-hex id",
           "ok": true,
-          "detail": "c235615e42a8613fee1ecb032f19341b5e6fe8ab594c276f4a0e926b68dd6af7 (64 chars)"
+          "detail": "f4a7f7a234399d64f32bc7cf52958a7d53cbfff9b727b3b9cc7465d55b149f86 (64 chars)"
         },
         {
           "name": "POST git/commits returns a 64-hex id",
           "ok": true,
-          "detail": "ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860 (64 chars)"
+          "detail": "f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e (64 chars)"
         },
         {
           "name": "POST git/refs creates the branch at the commit",
           "ok": true,
-          "detail": "ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860 == ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860"
+          "detail": "f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e == f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e"
         },
         {
           "name": "PATCH git/refs moves the branch",
           "ok": true,
-          "detail": "da7743c438d77e95388cc9662625b60e398115bc1d9c0f19eebb7f3ef0a05e3b == da7743c438d77e95388cc9662625b60e398115bc1d9c0f19eebb7f3ef0a05e3b"
+          "detail": "3ec268b775075f6c298b967aec3c5770d81a84589f19490dd87063fccb352f29 == 3ec268b775075f6c298b967aec3c5770d81a84589f19490dd87063fccb352f29"
         },
         {
           "name": "GET commits/{64} returns the commit",
           "ok": true,
-          "detail": "ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860 == ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860"
+          "detail": "f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e == f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e"
         },
         {
           "name": "GET commits/{12-char} resolves to the full SHA",
           "ok": true,
-          "detail": "ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860 == ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860"
+          "detail": "f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e == f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e"
         },
         {
           "name": "GET commits/{7-char} resolves to the full SHA",
           "ok": true,
-          "detail": "ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860 == ada8f561958e321cbcd76a2e41ebb8bc8940f7e04316c7c0e4314dd820cfc860"
+          "detail": "f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e == f6e350fb5808eb50206b4521cd736aa5e13b3b73a5a5f2e61170704e3ec3a68e"
         },
         {
           "name": "compare full...full: ahead_by 2",
@@ -1581,7 +1581,7 @@
         {
           "name": "compare main...branch: merge_base_commit is GITHUB_SHA",
           "ok": true,
-          "detail": "ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de == ce96cf39a759316461c28d7e6fec1c8d9ea064a23b0dc6bea80ad37938eb01de"
+          "detail": "4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e == 4851cf5d5d185ef7350213abff5003b523a3af2de74dfc982f3f25924bbf6c6e"
         },
         {
           "name": "DELETE git/refs removes the branch",
@@ -1591,10 +1591,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221052",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400283",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:44Z",
+      "checked_at": "2026-12-22T04:43:12Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:26Z",
       "status_since": "2026-12-22T04:37:26Z",
@@ -1627,10 +1627,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366220811",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400348",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:37Z",
+      "checked_at": "2026-12-22T04:43:02Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:10Z",
       "status_since": "2026-12-22T04:37:10Z",
@@ -1663,10 +1663,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221107",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400445",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:53Z",
+      "checked_at": "2026-12-22T04:43:03Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:24Z",
       "status_since": "2026-12-22T04:37:24Z",
@@ -1706,10 +1706,10 @@
         "https://github.com/github/gh-aw/issues/86488"
       ],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221276",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400648",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:47Z",
+      "checked_at": "2026-12-22T04:43:24Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:26Z",
       "status_since": "2026-12-22T04:37:26Z",
@@ -1747,10 +1747,10 @@
       ],
       "upstream": [],
       "qnighy": null,
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974062581/job/157366221204",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/50974425387/job/157367400373",
       "runner": "ubuntu-24.04",
       "git_version": "2.56.1",
-      "checked_at": "2026-12-22T04:40:51Z",
+      "checked_at": "2026-12-22T04:43:14Z",
       "source": "actions",
       "first_seen": "2026-12-22T04:37:11Z",
       "status_since": "2026-12-22T04:37:11Z",
@@ -2977,17 +2977,17 @@
       "subject_version": "4.19.0",
       "status": "fail",
       "tested": "Adds the npm fixture from the SHA-256 pkg repo with the latest Yarn 4 pinned by #commit=<64-char sha> and #tag=v0.1.0, and checks yarn.lock records the 64-char commit.",
-      "evidence": "yarn add pinned by sha: failed. exit 1 \u001b[91m➤\u001b[39m YN0001: │ Error: \u001b[38;5;173msmith-lab-sha256-fixture\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mgit+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\u001b[39m: Invalid commit hash",
+      "evidence": "yarn add pinned by sha: failed. exit 1 ➤ YN0001: │ Error: smith-lab-sha256-fixture@git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5: Invalid commit hash",
       "checks": [
         {
           "name": "yarn add pinned by sha",
           "ok": false,
-          "detail": "exit 1 \u001b[91m➤\u001b[39m YN0001: │ Error: \u001b[38;5;173msmith-lab-sha256-fixture\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mgit+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\u001b[39m: Invalid commit hash"
+          "detail": "exit 1 ➤ YN0001: │ Error: smith-lab-sha256-fixture@git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5: Invalid commit hash"
         },
         {
           "name": "yarn add pinned by tag",
           "ok": false,
-          "detail": "exit 1 \u001b[91m➤\u001b[39m YN0001: │ Error: \u001b[38;5;173msmith-lab-sha256-fixture\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mgit+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#tag=v0.1.0\u001b[39m: Unknown tag (\"v0.1.0\")"
+          "detail": "exit 1 ➤ YN0001: │ Error: smith-lab-sha256-fixture@git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#tag=v0.1.0: Unknown tag (\"v0.1.0\")"
         }
       ],
       "upstream": [],

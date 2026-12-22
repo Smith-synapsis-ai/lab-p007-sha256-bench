@@ -196,7 +196,7 @@
     <updated>2026-12-22T04:42:39Z</updated>
     <published>2026-12-22T04:42:39Z</published>
     <category term="package-manager"/>
-    <summary>Status: fail (new probe). Tested: Adds the npm fixture from the SHA-256 pkg repo with the latest Yarn 4 pinned by #commit=&lt;64-char sha&gt; and #tag=v0.1.0, and checks yarn.lock records the 64-char commit. Evidence: yarn add pinned by sha: failed. exit 1 [91m➤[39m YN0001: │ Error: [38;5;173msmith-lab-sha256-fixture[39m[38;5;37m@[39m[38;5;37mgit+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5[39m: Invalid commit hash</summary>
+    <summary>Status: fail (new probe). Tested: Adds the npm fixture from the SHA-256 pkg repo with the latest Yarn 4 pinned by #commit=&lt;64-char sha&gt; and #tag=v0.1.0, and checks yarn.lock records the 64-char commit. Evidence: yarn add pinned by sha: failed. exit 1 ➤ YN0001: │ Error: smith-lab-sha256-fixture@git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5: Invalid commit hash</summary>
   </entry>
   <entry>
     <title>uv 0.14.0: new probe, fail</title>
