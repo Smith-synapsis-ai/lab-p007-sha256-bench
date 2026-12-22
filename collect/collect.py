@@ -362,7 +362,7 @@ def collect(repo_dir: str, now: dt.datetime, overrides: dict[str, str] | None = 
                 state = "old"
                 note = f"newest envelope finished at {env['finished_at']}, more than {SOURCE_MAX_AGE_HOURS} h ago"
         if state != "ok":
-            (warn if state != "missing" or prev_sources.get(key) else info)(f"{key}: source {state}: {note}")
+            (warn if state != "missing" or (prev_sources.get(key) or {}).get("records") else info)(f"{key}: source {state}: {note}")
 
         ps = prev_sources.get(key) or {}
         src = {

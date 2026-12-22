@@ -66,11 +66,11 @@ td:nth-child(5) { min-width: 16rem; }
 td:nth-child(6) { white-space: nowrap; }
 @media (min-width: 761px) {
   table { table-layout: fixed; }
-  thead th:nth-child(1) { width: 17%; } thead th:nth-child(2) { width: 11%; } thead th:nth-child(3) { width: 10%; }
-  thead th:nth-child(4) { width: 25%; } thead th:nth-child(5) { width: 25%; } thead th:nth-child(6) { width: 8%; }
+  thead th:nth-child(1) { width: 16%; } thead th:nth-child(2) { width: 13%; } thead th:nth-child(3) { width: 9%; }
+  thead th:nth-child(4) { width: 24%; } thead th:nth-child(5) { width: 26%; } thead th:nth-child(6) { width: 8%; }
   thead th:nth-child(7) { width: 4%; }
   th, td { overflow-wrap: anywhere; }
-  td:nth-child(n) { min-width: 0; }
+  td:nth-child(n) { min-width: 0; white-space: normal; }
   thead th { white-space: normal; }
 }
 .pid { font-size: .78rem; color: var(--muted); font-weight: normal; }
