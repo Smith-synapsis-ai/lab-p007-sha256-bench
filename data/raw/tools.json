@@ -1,0 +1,1456 @@
+{
+  "schema": 1,
+  "source": "Smith-synapsis-ai/lab-p007-sha256-bench",
+  "workflow": "probe-tools",
+  "run_id": 50974311419,
+  "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419",
+  "finished_at": "2026-12-22T04:43:53Z",
+  "results": [
+    {
+      "schema": 1,
+      "id": "library/dulwich",
+      "name": "Dulwich",
+      "kind": "library",
+      "category": "Git implementations",
+      "homepage": "https://github.com/jelmer/dulwich",
+      "subject_version": "1.2.22",
+      "status": "pass",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with Dulwich, reads HEAD, walks the log, reads a blob, then clones the repo over HTTPS with dulwich.porcelain.clone and commits.",
+      "evidence": "All 6 checks pass: open a git-CLI clone (Repo() opened the CLI clone); HEAD is 64 hex and equals the CLI (HEAD 2fcbdc65…7dd5 vs CLI 2fcbdc65…7dd5); walk the log (2 commits (CLI 2)); read a blob (README blob 20f6b1c6…7fa6: # lab-p007-sha256-pkg — package fixtures)",
+      "checks": [
+        {
+          "name": "open a git-CLI clone",
+          "ok": true,
+          "detail": "Repo() opened the CLI clone"
+        },
+        {
+          "name": "HEAD is 64 hex and equals the CLI",
+          "ok": true,
+          "detail": "HEAD 2fcbdc65…7dd5 vs CLI 2fcbdc65…7dd5"
+        },
+        {
+          "name": "walk the log",
+          "ok": true,
+          "detail": "2 commits (CLI 2)"
+        },
+        {
+          "name": "read a blob",
+          "ok": true,
+          "detail": "README blob 20f6b1c6…7fa6: # lab-p007-sha256-pkg — package fixtures"
+        },
+        {
+          "name": "clone over HTTPS",
+          "ok": true,
+          "detail": "porcelain.clone HEAD 2fcbdc65…7dd5"
+        },
+        {
+          "name": "create a commit",
+          "ok": true,
+          "detail": "new commit fd856953…5f93"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/core/dulwich.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083233",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:28Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/git-cli",
+      "name": "Git (CLI)",
+      "kind": "library",
+      "category": "Git implementations",
+      "homepage": "https://git-scm.com/",
+      "subject_version": "2.56.1",
+      "status": "pass",
+      "tested": "Clones the SHA-256 pkg repo over HTTPS with the runner's git, then checks object format, 64-hex HEAD against ls-remote, log, tag, blob read, fsck and a new local commit.",
+      "evidence": "All 9 checks pass: git clone over HTTPS (exit 0 ); object format is sha256 (rev-parse --show-object-format: sha256); HEAD is 64 hex and equals ls-remote main (HEAD 2fcbdc65…7dd5, ls-remote 2fcbdc65…7dd5); git log walks history (2 commits)",
+      "checks": [
+        {
+          "name": "git clone over HTTPS",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "object format is sha256",
+          "ok": true,
+          "detail": "rev-parse --show-object-format: sha256"
+        },
+        {
+          "name": "HEAD is 64 hex and equals ls-remote main",
+          "ok": true,
+          "detail": "HEAD 2fcbdc65…7dd5, ls-remote 2fcbdc65…7dd5"
+        },
+        {
+          "name": "git log walks history",
+          "ok": true,
+          "detail": "2 commits"
+        },
+        {
+          "name": "tag v0.1.0 peels to the fixture commit",
+          "ok": true,
+          "detail": "343ed2e8…f6f1"
+        },
+        {
+          "name": "pinned commit is in history",
+          "ok": true,
+          "detail": "2fcbdc65…7dd5"
+        },
+        {
+          "name": "read a blob",
+          "ok": true,
+          "detail": "README first line: # lab-p007-sha256-pkg — package fixtures in a SHA-256 Git repository"
+        },
+        {
+          "name": "git fsck --strict",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "create a commit",
+          "ok": true,
+          "detail": "new commit 63dbb451…36e6"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/frontends/git.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083144",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:29Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/git2-rs",
+      "name": "git2-rs (libgit2)",
+      "kind": "library",
+      "category": "Git bindings",
+      "homepage": "https://github.com/rust-lang/git2-rs",
+      "subject_version": "git2 v0.22.0 (libgit2-sys v0.19.0+2.0.0)",
+      "status": "partial",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest git2 crate (default features), checks HEAD, walks the log, reads a blob, then Repository::clone over HTTPS.",
+      "evidence": "4/5 checks pass; failing: clone over HTTPS: there is no TLS stream available; class=Ssl (16)",
+      "checks": [
+        {
+          "name": "open a git-CLI clone",
+          "ok": true,
+          "detail": "Repository::open ok"
+        },
+        {
+          "name": "CLI clone: HEAD is 64 hex and equals the CLI",
+          "ok": true,
+          "detail": "HEAD 2fcbdc65…7dd5 vs CLI 2fcbdc65…7dd5"
+        },
+        {
+          "name": "CLI clone: walk the log",
+          "ok": true,
+          "detail": "2 commits (CLI 2)"
+        },
+        {
+          "name": "CLI clone: read a blob",
+          "ok": true,
+          "detail": "README blob 20f6b1c6…7fa6"
+        },
+        {
+          "name": "clone over HTTPS",
+          "ok": false,
+          "detail": "there is no TLS stream available; class=Ssl (16)"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/bindings/git2-rs.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083102",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:43:02Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/gitoxide",
+      "name": "gitoxide (gix CLI)",
+      "kind": "library",
+      "category": "Git implementations",
+      "homepage": "https://github.com/GitoxideLabs/gitoxide",
+      "subject_version": "v0.62.0",
+      "status": "pass",
+      "tested": "Downloads the latest gix release binary, clones the SHA-256 pkg repo over HTTPS, resolves HEAD, lists the log, reads a blob and verifies the repo; also resolves HEAD in a git-CLI clone.",
+      "evidence": "All 7 checks pass: rev parse HEAD in a git-CLI clone (2fcbdc65…7dd5); gix clone over HTTPS (exit 0 ); cloned HEAD is 64 hex and equals the CLI (2fcbdc65…7dd5); gix log lists the history (2 log lines (CLI 2 commits))",
+      "checks": [
+        {
+          "name": "rev parse HEAD in a git-CLI clone",
+          "ok": true,
+          "detail": "2fcbdc65…7dd5"
+        },
+        {
+          "name": "gix clone over HTTPS",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "cloned HEAD is 64 hex and equals the CLI",
+          "ok": true,
+          "detail": "2fcbdc65…7dd5"
+        },
+        {
+          "name": "gix log lists the history",
+          "ok": true,
+          "detail": "2 log lines (CLI 2 commits)"
+        },
+        {
+          "name": "gix cat reads a blob",
+          "ok": true,
+          "detail": "# lab-p007-sha256-pkg — package fixtures in a SHA-256 Git repository"
+        },
+        {
+          "name": "gix verify",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "git fsck accepts the gix clone",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/core/gitoxide.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083174",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:26Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/gitpython",
+      "name": "GitPython",
+      "kind": "library",
+      "category": "Git bindings",
+      "homepage": "https://github.com/gitpython-developers/GitPython",
+      "subject_version": "3.2.1",
+      "status": "fail",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with GitPython, checks HEAD, iter_commits, a blob and the tag, then clone_from over HTTPS, index.commit and fsck.",
+      "evidence": "HEAD is 64 hex and equals the CLI: failed. ValueError: Failed to parse reference information from 'refs/heads/main'",
+      "checks": [
+        {
+          "name": "open a git-CLI clone",
+          "ok": true,
+          "detail": "Repo() opened the CLI clone"
+        },
+        {
+          "name": "HEAD is 64 hex and equals the CLI",
+          "ok": false,
+          "detail": "ValueError: Failed to parse reference information from 'refs/heads/main'"
+        },
+        {
+          "name": "walk the log (iter_commits)",
+          "ok": false,
+          "detail": "ValueError: Failed to parse reference information from 'refs/heads/main'"
+        },
+        {
+          "name": "read a blob",
+          "ok": false,
+          "detail": "ValueError: Failed to parse reference information from 'refs/heads/main'"
+        },
+        {
+          "name": "resolve the annotated tag",
+          "ok": false,
+          "detail": "ValueError: Failed to parse reference information from 'refs/tags/v0.1.0'"
+        },
+        {
+          "name": "clone over HTTPS (clone_from)",
+          "ok": false,
+          "detail": "ValueError: Failed to parse reference information from 'refs/heads/main'"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/bindings/gitpython.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083103",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:27Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/go-git",
+      "name": "go-git (v5)",
+      "kind": "library",
+      "category": "Git implementations",
+      "homepage": "https://github.com/go-git/go-git",
+      "subject_version": "v5.19.5",
+      "status": "fail",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with go-git v5 (PlainOpen), checks HEAD, walks the log and reads a blob, then PlainClone over HTTPS and the same checks.",
+      "evidence": "PlainOpen a git-CLI clone: failed. err=unknown extension: objectformat",
+      "checks": [
+        {
+          "name": "PlainOpen a git-CLI clone",
+          "ok": false,
+          "detail": "err=unknown extension: objectformat"
+        },
+        {
+          "name": "PlainClone over HTTPS",
+          "ok": false,
+          "detail": "err=pkt-line 3: no space after hash (477a46a77f693f039e097dd5 HEADmulti_ack thin-pack side-band side-band-64k ofs-delta shallow deepen-since deepen-not deepen-relative no-progress include-tag multi_ack_detailed allow-tip-sha1-in-want allow-reachable-sha1-in-want no-done symref=HEAD:refs/heads/main filter object-format=sha256 agent=git/github-b3846"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/core/go-git.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083306",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:47Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/go-git-v6",
+      "name": "go-git (v6)",
+      "kind": "library",
+      "category": "Git implementations",
+      "homepage": "https://github.com/go-git/go-git",
+      "subject_version": "v6.0.0-beta.2",
+      "status": "pass",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with go-git v6 (PlainOpen), checks HEAD, walks the log and reads a blob, then PlainClone over HTTPS and the same checks.",
+      "evidence": "All 8 checks pass: PlainOpen a git-CLI clone (err=<nil>); CLI clone: HEAD is 64 hex and equals the CLI (HEAD 2fcbdc65…7dd5 vs CLI 2fcbdc65…7dd5); CLI clone: walk the log (2 commits (CLI 2) err=<nil>); CLI clone: read a blob (README blob 20f6b1c6…7fa6 err=<nil>)",
+      "checks": [
+        {
+          "name": "PlainOpen a git-CLI clone",
+          "ok": true,
+          "detail": "err=<nil>"
+        },
+        {
+          "name": "CLI clone: HEAD is 64 hex and equals the CLI",
+          "ok": true,
+          "detail": "HEAD 2fcbdc65…7dd5 vs CLI 2fcbdc65…7dd5"
+        },
+        {
+          "name": "CLI clone: walk the log",
+          "ok": true,
+          "detail": "2 commits (CLI 2) err=<nil>"
+        },
+        {
+          "name": "CLI clone: read a blob",
+          "ok": true,
+          "detail": "README blob 20f6b1c6…7fa6 err=<nil>"
+        },
+        {
+          "name": "PlainClone over HTTPS",
+          "ok": true,
+          "detail": "err=<nil>"
+        },
+        {
+          "name": "go-git clone: HEAD is 64 hex and equals the CLI",
+          "ok": true,
+          "detail": "HEAD 2fcbdc65…7dd5 vs CLI 2fcbdc65…7dd5"
+        },
+        {
+          "name": "go-git clone: walk the log",
+          "ok": true,
+          "detail": "2 commits (CLI 2) err=<nil>"
+        },
+        {
+          "name": "go-git clone: read a blob",
+          "ok": true,
+          "detail": "README blob 20f6b1c6…7fa6 err=<nil>"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/core/go-git.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083446",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:55Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/isomorphic-git",
+      "name": "isomorphic-git",
+      "kind": "library",
+      "category": "Git implementations",
+      "homepage": "https://www.npmjs.com/package/isomorphic-git",
+      "subject_version": "1.45.16",
+      "status": "fail",
+      "tested": "Resolves HEAD, walks the log and reads a blob in a git-CLI clone of the SHA-256 pkg repo with isomorphic-git, then clones it over HTTPS and commits.",
+      "evidence": "open a git-CLI clone (resolveRef HEAD): failed. NotFoundError: Could not find 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5.",
+      "checks": [
+        {
+          "name": "open a git-CLI clone (resolveRef HEAD)",
+          "ok": false,
+          "detail": "NotFoundError: Could not find 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5."
+        },
+        {
+          "name": "walk the log of the CLI clone",
+          "ok": false,
+          "detail": "NotFoundError: Could not find 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5."
+        },
+        {
+          "name": "read a blob from the CLI clone",
+          "ok": false,
+          "detail": "NotFoundError: Could not find 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5."
+        },
+        {
+          "name": "clone over HTTPS",
+          "ok": false,
+          "detail": "NotFoundError: Could not find 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5."
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/core/isomorphic-git.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083205",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:23Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/jgit",
+      "name": "JGit",
+      "kind": "library",
+      "category": "Git implementations",
+      "homepage": "https://github.com/eclipse-jgit/jgit",
+      "subject_version": "8.0.0.202612020050-r",
+      "status": "error",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest JGit (Git.open), resolves HEAD and walks the log, then cloneRepository over HTTPS.",
+      "evidence": "Probe could not run: compiling the JGit probe failed: Probe.java:3: error: cannot access Git",
+      "checks": [],
+      "upstream": [],
+      "qnighy": "categories/core/jgit.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083180",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:38Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/libgit2sharp",
+      "name": "LibGit2Sharp",
+      "kind": "library",
+      "category": "Git bindings",
+      "homepage": "https://github.com/libgit2/libgit2sharp",
+      "subject_version": "0.32.0",
+      "status": "fail",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest LibGit2Sharp, reads HEAD and counts commits, then Repository.Clone over HTTPS.",
+      "evidence": "open a git-CLI clone: failed. LibGit2SharpException: unknown object format 'sha256'",
+      "checks": [
+        {
+          "name": "open a git-CLI clone",
+          "ok": false,
+          "detail": "LibGit2SharpException: unknown object format 'sha256'"
+        },
+        {
+          "name": "clone over HTTPS",
+          "ok": false,
+          "detail": "LibGit2SharpException: unknown remote object format 'sha256'"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/bindings/libgit2sharp.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083216",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:47Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/pygit2",
+      "name": "pygit2 (libgit2)",
+      "kind": "library",
+      "category": "Git bindings",
+      "homepage": "https://github.com/libgit2/pygit2",
+      "subject_version": "1.21.1 (libgit2 1.9.8)",
+      "status": "fail",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest pygit2 wheel (bundled libgit2), checks HEAD, walks the log, reads a blob, then clone_repository over HTTPS and a commit.",
+      "evidence": "open a git-CLI clone: failed. InvalidError: /home/runner/work/_temp/probe-work-2103/cli: unknown object format 'sha256'",
+      "checks": [
+        {
+          "name": "open a git-CLI clone",
+          "ok": false,
+          "detail": "InvalidError: /home/runner/work/_temp/probe-work-2103/cli: unknown object format 'sha256'"
+        },
+        {
+          "name": "clone over HTTPS (clone_repository)",
+          "ok": false,
+          "detail": "GitError: unknown remote object format 'sha256'"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/bindings/pygit2.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083187",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:32Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/rugged",
+      "name": "Rugged (libgit2)",
+      "kind": "library",
+      "category": "Git bindings",
+      "homepage": "https://github.com/libgit2/rugged",
+      "subject_version": "1.9.8 (libgit2 1.9.8)",
+      "status": "fail",
+      "tested": "Opens a git-CLI clone of the SHA-256 pkg repo with the latest Rugged gem, reads HEAD and walks the log, then clone_at over HTTPS.",
+      "evidence": "open a git-CLI clone: failed. Rugged::RepositoryError: unknown object format 'sha256'",
+      "checks": [
+        {
+          "name": "open a git-CLI clone",
+          "ok": false,
+          "detail": "Rugged::RepositoryError: unknown object format 'sha256'"
+        },
+        {
+          "name": "clone over HTTPS",
+          "ok": false,
+          "detail": "Rugged::InvalidError: unknown remote object format 'sha256'"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/bindings/rugged.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083166",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:43:34Z"
+    },
+    {
+      "schema": 1,
+      "id": "library/simple-git",
+      "name": "simple-git",
+      "kind": "library",
+      "category": "Git bindings",
+      "homepage": "https://www.npmjs.com/package/simple-git",
+      "subject_version": "4.3.0",
+      "status": "partial",
+      "tested": "Runs simple-git revparse, log, branch, clone and commit against the SHA-256 pkg repo and checks the parsed 64-hex hashes.",
+      "evidence": "4/5 checks pass; failing: commit() returns the new commit: commit() -> '255415b7a6477184ce142b4ab2cd110dfd8b35dc' (40 chars), HEAD 255415b7…2f62",
+      "checks": [
+        {
+          "name": "revparse HEAD in a git-CLI clone",
+          "ok": true,
+          "detail": "HEAD 2fcbdc65…7dd5"
+        },
+        {
+          "name": "log() parses commits with 64-hex hashes",
+          "ok": true,
+          "detail": "2 commits, latest 2fcbdc65…7dd5"
+        },
+        {
+          "name": "status() and branch()",
+          "ok": true,
+          "detail": "current main, branch commit 2fcbdc6"
+        },
+        {
+          "name": "clone over HTTPS",
+          "ok": true,
+          "detail": "clone HEAD 2fcbdc65…7dd5"
+        },
+        {
+          "name": "commit() returns the new commit",
+          "ok": false,
+          "detail": "commit() -> '255415b7a6477184ce142b4ab2cd110dfd8b35dc' (40 chars), HEAD 255415b7…2f62"
+        }
+      ],
+      "upstream": [],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083190",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:24Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/bundler",
+      "name": "Bundler",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://bundler.io/",
+      "subject_version": "4.1.3",
+      "status": "partial",
+      "tested": "bundle install of the Ruby fixture from the SHA-256 pkg repo with git:, ref: <64-char sha> and with tag: v0.1.0 (latest Bundler), checking Gemfile.lock revision and require.",
+      "evidence": "5/6 checks pass; failing: Gemfile.lock revision is the 64-char commit (tag): revision 93fa36445579a657e0531090e274a40d6a2fc1d0c7cabea64df9790453c5810d",
+      "checks": [
+        {
+          "name": "bundle install pinned by sha",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "Gemfile.lock revision is the 64-char commit (sha)",
+          "ok": true,
+          "detail": "revision 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5"
+        },
+        {
+          "name": "require the gem (sha)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        },
+        {
+          "name": "bundle install pinned by tag",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "Gemfile.lock revision is the 64-char commit (tag)",
+          "ok": false,
+          "detail": "revision 93fa36445579a657e0531090e274a40d6a2fc1d0c7cabea64df9790453c5810d"
+        },
+        {
+          "name": "require the gem (tag)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/bundler.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083272",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:29Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/cargo-git-cli",
+      "name": "Cargo (git-cli)",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://doc.rust-lang.org/cargo/",
+      "subject_version": "1.100.1",
+      "status": "fail",
+      "tested": "Builds a scratch crate depending on the Rust fixture in the SHA-256 pkg repo by git rev = <64-char sha> and by tag = v0.1.0 (Cargo git-cli git fetcher) and checks Cargo.lock.",
+      "evidence": "cargo build with git dependency pinned by sha: failed. exit 101 fatal: mismatched algorithms: client sha1; server sha256",
+      "checks": [
+        {
+          "name": "cargo build with git dependency pinned by sha",
+          "ok": false,
+          "detail": "exit 101 fatal: mismatched algorithms: client sha1; server sha256"
+        },
+        {
+          "name": "cargo build with git dependency pinned by tag",
+          "ok": false,
+          "detail": "exit 101 fatal: mismatched algorithms: client sha1; server sha256"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/cargo.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083381",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:23Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/cargo-libgit2",
+      "name": "Cargo (default)",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://doc.rust-lang.org/cargo/",
+      "subject_version": "1.100.1",
+      "status": "fail",
+      "tested": "Builds a scratch crate depending on the Rust fixture in the SHA-256 pkg repo by git rev = <64-char sha> and by tag = v0.1.0 (Cargo default git fetcher) and checks Cargo.lock.",
+      "evidence": "cargo build with git dependency pinned by sha: failed. exit 101 unknown remote object format 'sha256'; class=Invalid (3)",
+      "checks": [
+        {
+          "name": "cargo build with git dependency pinned by sha",
+          "ok": false,
+          "detail": "exit 101 unknown remote object format 'sha256'; class=Invalid (3)"
+        },
+        {
+          "name": "cargo build with git dependency pinned by tag",
+          "ok": false,
+          "detail": "exit 101 unknown remote object format 'sha256'; class=Invalid (3)"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/cargo.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083267",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:28Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/composer",
+      "name": "Composer",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://getcomposer.org/",
+      "subject_version": "2.11.4",
+      "status": "pass",
+      "tested": "composer require of the PHP fixture from the SHA-256 pkg repo as a VCS repository, pinned by dev-main#<64-char sha> and by the v0.1.0 tag (latest Composer), checking composer.lock source.reference.",
+      "evidence": "All 6 checks pass: composer require pinned by sha (dev-main#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5) (exit 0 ); composer.lock source.reference is the 64-char commit (sha) (reference 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5); autoload the package (sha) (hello from a SHA-256 repository); composer require pinned by tag (0.1.0) (exit 0 )",
+      "checks": [
+        {
+          "name": "composer require pinned by sha (dev-main#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "composer.lock source.reference is the 64-char commit (sha)",
+          "ok": true,
+          "detail": "reference 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5"
+        },
+        {
+          "name": "autoload the package (sha)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        },
+        {
+          "name": "composer require pinned by tag (0.1.0)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "composer.lock source.reference is the 64-char commit (tag)",
+          "ok": true,
+          "detail": "reference 343ed2e8431cb09151549a02c51ffa309503fc1d14e435c9d31a6b8d54bef6f1"
+        },
+        {
+          "name": "autoload the package (tag)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/composer.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083622",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:29Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/go-modules-direct",
+      "name": "Go modules (direct)",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://go.dev/ref/mod",
+      "subject_version": "go1.26.11",
+      "status": "pass",
+      "tested": "go get the Go fixture from the SHA-256 pkg repo with GOPROXY=direct (the go command runs git itself), pinned by 64-char commit and by tag v0.1.0, then builds against it.",
+      "evidence": "All 6 checks pass: go get pinned by sha (direct) (exit 0 ); pseudo-version names the pinned commit (pseudo-version v0.1.1-0.20261222042821-2fcbdc65a910); build and run against the module (sha) (hello from a SHA-256 repository); go get pinned by tag (direct) (exit 0 )",
+      "checks": [
+        {
+          "name": "go get pinned by sha (direct)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "pseudo-version names the pinned commit",
+          "ok": true,
+          "detail": "pseudo-version v0.1.1-0.20261222042821-2fcbdc65a910"
+        },
+        {
+          "name": "build and run against the module (sha)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        },
+        {
+          "name": "go get pinned by tag (direct)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "tag resolves to version v0.1.0",
+          "ok": true,
+          "detail": "version v0.1.0"
+        },
+        {
+          "name": "build and run against the module (tag)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        }
+      ],
+      "upstream": [],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083508",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:33Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/go-modules-proxy",
+      "name": "Go modules (proxy)",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://go.dev/ref/mod",
+      "subject_version": "go1.26.11",
+      "status": "pass",
+      "tested": "go get the Go fixture from the SHA-256 pkg repo through the default module proxy and checksum DB (proxy.golang.org, sum.golang.org), pinned by 64-char commit and by tag v0.1.0, then builds against it.",
+      "evidence": "All 6 checks pass: go get pinned by sha (proxy) (exit 0 ); pseudo-version names the pinned commit (pseudo-version v0.1.1-0.20261222042821-2fcbdc65a910); build and run against the module (sha) (hello from a SHA-256 repository); go get pinned by tag (proxy) (exit 0 )",
+      "checks": [
+        {
+          "name": "go get pinned by sha (proxy)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "pseudo-version names the pinned commit",
+          "ok": true,
+          "detail": "pseudo-version v0.1.1-0.20261222042821-2fcbdc65a910"
+        },
+        {
+          "name": "build and run against the module (sha)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        },
+        {
+          "name": "go get pinned by tag (proxy)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "tag resolves to version v0.1.0",
+          "ok": true,
+          "detail": "version v0.1.0"
+        },
+        {
+          "name": "build and run against the module (tag)",
+          "ok": true,
+          "detail": "hello from a SHA-256 repository"
+        }
+      ],
+      "upstream": [],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083567",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:30Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/npm",
+      "name": "npm CLI",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://github.com/npm/cli",
+      "subject_version": "12.2.3",
+      "status": "pass",
+      "tested": "Installs the npm fixture from the SHA-256 pkg repo with npm@latest pinned by git+https://…#<64-char sha> and by github:…#v0.1.0, and checks package-lock.json resolved URLs and the installed files.",
+      "evidence": "All 6 checks pass: npm install pinned by sha (git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5) (exit 0 ); package-lock resolved URL carries the 64-char commit (sha) (resolved git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5); installed files are present (sha); npm install pinned by tag (github:Smith-synapsis-ai/lab-p007-sha256-pkg#v0.1.0) (exit 0 )",
+      "checks": [
+        {
+          "name": "npm install pinned by sha (git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "package-lock resolved URL carries the 64-char commit (sha)",
+          "ok": true,
+          "detail": "resolved git+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5"
+        },
+        {
+          "name": "installed files are present (sha)",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "npm install pinned by tag (github:Smith-synapsis-ai/lab-p007-sha256-pkg#v0.1.0)",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "package-lock resolved URL carries the 64-char commit (tag)",
+          "ok": true,
+          "detail": "resolved git+ssh://git@github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#343ed2e8431cb09151549a02c51ffa309503fc1d14e435c9d31a6b8d54bef6f1"
+        },
+        {
+          "name": "installed files are present (tag)",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/npm.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083477",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:30Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/pip",
+      "name": "pip",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://pip.pypa.io/",
+      "subject_version": "26.3.1",
+      "status": "pass",
+      "tested": "pip-installs the Python fixture from the SHA-256 pkg repo pinned by 64-char commit and by tag v0.1.0, and checks direct_url.json commit_id and the setuptools-scm version.",
+      "evidence": "All 5 checks pass: install pinned by 64-char commit (exit 0 ); direct_url.json records the 64-char commit (commit_id 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5); version from setuptools-scm carries the commit prefix (version 0.1.1.dev1+g2fcbdc65a); install pinned by tag v0.1.0 (exit 0 )",
+      "checks": [
+        {
+          "name": "install pinned by 64-char commit",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "direct_url.json records the 64-char commit",
+          "ok": true,
+          "detail": "commit_id 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5"
+        },
+        {
+          "name": "version from setuptools-scm carries the commit prefix",
+          "ok": true,
+          "detail": "version 0.1.1.dev1+g2fcbdc65a"
+        },
+        {
+          "name": "install pinned by tag v0.1.0",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "tag install resolves to the tagged commit, version 0.1.0",
+          "ok": true,
+          "detail": "commit_id 343ed2e8…f6f1, version 0.1.0"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/pip.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083578",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:45Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/pnpm",
+      "name": "pnpm",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://pnpm.io/",
+      "subject_version": "12.30.1",
+      "status": "pass",
+      "tested": "Adds the npm fixture from the SHA-256 pkg repo with pnpm@latest pinned by 64-char commit and by tag v0.1.0, and checks pnpm-lock.yaml records the 64-char commit.",
+      "evidence": "All 6 checks pass: pnpm add pinned by sha (exit 0 ); pnpm-lock.yaml records the 64-char commit (sha) (lab-p007-sha256-pkg#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5); installed files are present (sha); pnpm add pinned by tag (exit 0 )",
+      "checks": [
+        {
+          "name": "pnpm add pinned by sha",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "pnpm-lock.yaml records the 64-char commit (sha)",
+          "ok": true,
+          "detail": "lab-p007-sha256-pkg#2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5"
+        },
+        {
+          "name": "installed files are present (sha)",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "pnpm add pinned by tag",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "pnpm-lock.yaml records the 64-char commit (tag)",
+          "ok": true,
+          "detail": "lab-p007-sha256-pkg#v0.1.0"
+        },
+        {
+          "name": "installed files are present (tag)",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/pnpm.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083612",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:47Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/poetry",
+      "name": "Poetry",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://python-poetry.org/",
+      "subject_version": "2.5.3",
+      "status": "pass",
+      "tested": "Adds the Python fixture from the SHA-256 pkg repo to a scratch Poetry project pinned by 64-char commit and by tag v0.1.0 and checks poetry.lock resolved_reference.",
+      "evidence": "All 4 checks pass: poetry add pinned by sha (exit 0 ); poetry.lock resolved_reference is the 64-char commit (sha) (resolved_reference 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5); poetry add pinned by tag (exit 0 ); poetry.lock resolved_reference is the 64-char commit (tag) (resolved_reference 343ed2e8431cb09151549a02c51ffa309503fc1d14e435c9d31a6b8d54bef6f1)",
+      "checks": [
+        {
+          "name": "poetry add pinned by sha",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "poetry.lock resolved_reference is the 64-char commit (sha)",
+          "ok": true,
+          "detail": "resolved_reference 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5"
+        },
+        {
+          "name": "poetry add pinned by tag",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "poetry.lock resolved_reference is the 64-char commit (tag)",
+          "ok": true,
+          "detail": "resolved_reference 343ed2e8431cb09151549a02c51ffa309503fc1d14e435c9d31a6b8d54bef6f1"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/poetry.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083687",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:56Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/swiftpm",
+      "name": "Swift Package Manager",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://www.swift.org/documentation/package-manager/",
+      "subject_version": "6.4.3",
+      "status": "fail",
+      "tested": "swift build of a scratch package depending on the Swift fixture in the SHA-256 pkg repo by revision: <64-char sha> and by exact: \"0.1.0\" (tag v0.1.0), checking Package.resolved.",
+      "evidence": "swift build with dependency pinned by sha: failed. exit 1 error: malformedResponse(\"expected an object hash in 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\") in https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git",
+      "checks": [
+        {
+          "name": "swift build with dependency pinned by sha",
+          "ok": false,
+          "detail": "exit 1 error: malformedResponse(\"expected an object hash in 2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\") in https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git"
+        },
+        {
+          "name": "swift build with dependency pinned by tag",
+          "ok": false,
+          "detail": "exit 1 error: the package at '/' cannot be accessed (malformedResponse(\"unexpected tree entry \\'100644 blob a4d1c392754e3b58460c59d0fd835a1f0748974b2018d518e1c746a522e9e428\\t.gitignore\\' in \\'100644 blob a4d1c392754e3b58460c59d0fd835a1f0748974b2018d518e1c746a522e9e428\\t.gitignore\\n100644 blob 703fd101baad3"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/swift-package-manager.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083580",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:55Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/uv",
+      "name": "uv",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://github.com/astral-sh/uv",
+      "subject_version": "0.14.0",
+      "status": "fail",
+      "tested": "Installs the Python fixture from the SHA-256 pkg repo with the latest uv (uv pip install @<sha>, uv add --rev <sha>, uv add --tag v0.1.0) and checks uv.lock records the 64-char commit.",
+      "evidence": "uv pip install pinned by 64-char commit: failed. exit 1 fatal: mismatched algorithms: client sha1; server sha256",
+      "checks": [
+        {
+          "name": "uv pip install pinned by 64-char commit",
+          "ok": false,
+          "detail": "exit 1 fatal: mismatched algorithms: client sha1; server sha256"
+        },
+        {
+          "name": "uv add --rev <64-char sha>",
+          "ok": false,
+          "detail": "exit 2 fatal: mismatched algorithms: client sha1; server sha256"
+        },
+        {
+          "name": "uv add --tag v0.1.0",
+          "ok": false,
+          "detail": "exit 2 fatal: mismatched algorithms: client sha1; server sha256"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/uv.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083529",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:38Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/yarn-berry",
+      "name": "Yarn Berry (4.x)",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://yarnpkg.com/",
+      "subject_version": "4.19.0",
+      "status": "fail",
+      "tested": "Adds the npm fixture from the SHA-256 pkg repo with the latest Yarn 4 pinned by #commit=<64-char sha> and #tag=v0.1.0, and checks yarn.lock records the 64-char commit.",
+      "evidence": "yarn add pinned by sha: failed. exit 1 \u001b[91m➤\u001b[39m YN0001: │ Error: \u001b[38;5;173msmith-lab-sha256-fixture\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mgit+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\u001b[39m: Invalid commit hash",
+      "checks": [
+        {
+          "name": "yarn add pinned by sha",
+          "ok": false,
+          "detail": "exit 1 \u001b[91m➤\u001b[39m YN0001: │ Error: \u001b[38;5;173msmith-lab-sha256-fixture\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mgit+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#commit=2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\u001b[39m: Invalid commit hash"
+        },
+        {
+          "name": "yarn add pinned by tag",
+          "ok": false,
+          "detail": "exit 1 \u001b[91m➤\u001b[39m YN0001: │ Error: \u001b[38;5;173msmith-lab-sha256-fixture\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mgit+https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git#tag=v0.1.0\u001b[39m: Unknown tag (\"v0.1.0\")"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/yarn.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083629",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:39Z"
+    },
+    {
+      "schema": 1,
+      "id": "pkg/yarn-classic",
+      "name": "Yarn Classic (1.x)",
+      "kind": "package-manager",
+      "category": "Package managers",
+      "homepage": "https://classic.yarnpkg.com/",
+      "subject_version": "1.22.22",
+      "status": "fail",
+      "tested": "Adds the npm fixture from the SHA-256 pkg repo with yarn@1 pinned by 64-char commit and by tag v0.1.0, and checks yarn.lock records the 64-char commit.",
+      "evidence": "yarn add pinned by sha: failed. exit 1 error Couldn't find match for \"2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\" in \"refs/heads/main,refs/tags/v0.1.0\" for \"https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git\".",
+      "checks": [
+        {
+          "name": "yarn add pinned by sha",
+          "ok": false,
+          "detail": "exit 1 error Couldn't find match for \"2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5\" in \"refs/heads/main,refs/tags/v0.1.0\" for \"https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git\"."
+        },
+        {
+          "name": "yarn add pinned by tag",
+          "ok": false,
+          "detail": "exit 1 error Couldn't find match for \"343ed2e8431cb09151549a02c51ffa309503fc1d14e435c9d31a6b8d54bef6f1\" in \"refs/heads/main,refs/tags/v0.1.0\" for \"https://github.com/Smith-synapsis-ai/lab-p007-sha256-pkg.git\"."
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/packaging/yarn.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083532",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:49Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/commitlint",
+      "name": "commitlint",
+      "kind": "tool",
+      "category": "Git hooks",
+      "homepage": "https://commitlint.js.org/",
+      "subject_version": "21.3.0",
+      "status": "pass",
+      "tested": "In a fresh clone of the SHA-256 pkg repo, adds one conventional and one bad commit and runs commitlint --from <64-char sha> --to HEAD; it must pass on the good range and fail on the bad one.",
+      "evidence": "All 2 checks pass: commitlint passes a good range given by 64-char IDs (exit 0 ); commitlint rejects a bad commit in the range (exit 1)",
+      "checks": [
+        {
+          "name": "commitlint passes a good range given by 64-char IDs",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "commitlint rejects a bad commit in the range",
+          "ok": true,
+          "detail": "exit 1"
+        }
+      ],
+      "upstream": [],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083570",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:41Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/dotnet-sourcelink",
+      "name": "dotnet build (SourceLink, Microsoft.Build.Tasks.Git)",
+      "kind": "tool",
+      "category": "Build and release tools",
+      "homepage": "https://github.com/dotnet/sourcelink",
+      "subject_version": ".NET SDK 11.0.100",
+      "status": "pass",
+      "tested": "Runs dotnet build on a new class library inside a fresh clone of the SHA-256 pkg repo (SourceLink reads the repo through Microsoft.Build.Tasks.Git) and checks the assembly's informational version carries the 64-char commit.",
+      "evidence": "All 2 checks pass: dotnet build inside a SHA-256 repo (exit 0 ); InformationalVersion carries the 64-char commit (1.0.0+2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5)",
+      "checks": [
+        {
+          "name": "dotnet build inside a SHA-256 repo",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "InformationalVersion carries the 64-char commit",
+          "ok": true,
+          "detail": "1.0.0+2fcbdc65a910b8083318a8f065d136845b4839c0477a46a77f693f039e097dd5"
+        }
+      ],
+      "upstream": [
+        "https://github.com/orgs/community/discussions/214481"
+      ],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083778",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:55Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/git-filter-repo",
+      "name": "git-filter-repo",
+      "kind": "tool",
+      "category": "Build and release tools",
+      "homepage": "https://github.com/newren/git-filter-repo",
+      "subject_version": "2.47.0",
+      "status": "fail",
+      "tested": "Runs git-filter-repo (latest) on a fresh clone of the SHA-256 pkg repo to drop one file from all history, then checks the result is still SHA-256, rewritten, fsck-clean and has the tag.",
+      "evidence": "git filter-repo --invert-paths --path LICENSE: failed. exit 1 ValueError: invalid literal for int() with base 10: b'a4d1c392754e3b58460c59d0fd835a1f0748974b2018d518e1c746a522e9e428'",
+      "checks": [
+        {
+          "name": "git filter-repo --invert-paths --path LICENSE",
+          "ok": false,
+          "detail": "exit 1 ValueError: invalid literal for int() with base 10: b'a4d1c392754e3b58460c59d0fd835a1f0748974b2018d518e1c746a522e9e428'"
+        }
+      ],
+      "upstream": [],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367083527",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:44Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/hatch-vcs",
+      "name": "hatch-vcs",
+      "kind": "tool",
+      "category": "Build and release tools",
+      "homepage": "https://github.com/ofek/hatch-vcs",
+      "subject_version": "hatch-vcs 0.5.0 / hatchling 1.33.0",
+      "status": "pass",
+      "tested": "Builds a wheel of a tiny hatchling + hatch-vcs project in a new SHA-256 repo (tag v1.0.0, then one more commit) and checks the wheel version carries the commit prefix.",
+      "evidence": "All 2 checks pass: wheel builds (exit 0 ); wheel version is 1.0.1.dev1+g<prefix of the 64-char HEAD> (hprobe-1.0.1.dev1+g8d267d390-py2.py3-none-any.whl (HEAD 8d267d39…3992))",
+      "checks": [
+        {
+          "name": "wheel builds",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "wheel version is 1.0.1.dev1+g<prefix of the 64-char HEAD>",
+          "ok": true,
+          "detail": "hprobe-1.0.1.dev1+g8d267d390-py2.py3-none-any.whl (HEAD 8d267d39…3992)"
+        }
+      ],
+      "upstream": [],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367085986",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:45Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/husky-lint-staged",
+      "name": "Husky + lint-staged",
+      "kind": "tool",
+      "category": "Git hooks",
+      "homepage": "https://typicode.github.io/husky/",
+      "subject_version": "husky 9.1.7 / lint-staged 17.7.1",
+      "status": "pass",
+      "tested": "In a fresh clone of the SHA-256 pkg repo, installs Husky and lint-staged, adds a pre-commit hook running lint-staged with a file-rewriting task, commits, and checks the hook ran and the commit landed.",
+      "evidence": "All 3 checks pass: git commit through the Husky hook (exit 0 , HEAD a492ea4f…b0da); lint-staged rewrote the staged file inside the commit (probe linted ); working tree clean after lint-staged",
+      "checks": [
+        {
+          "name": "git commit through the Husky hook",
+          "ok": true,
+          "detail": "exit 0 , HEAD a492ea4f…b0da"
+        },
+        {
+          "name": "lint-staged rewrote the staged file inside the commit",
+          "ok": true,
+          "detail": "probe linted "
+        },
+        {
+          "name": "working tree clean after lint-staged",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/local-tools/husky.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367086079",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:40Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/lefthook",
+      "name": "lefthook",
+      "kind": "tool",
+      "category": "Git hooks",
+      "homepage": "https://github.com/evilmartians/lefthook",
+      "subject_version": "2.3.3",
+      "status": "pass",
+      "tested": "In a fresh clone of the SHA-256 pkg repo, installs lefthook, configures a pre-commit command over staged files, commits, and checks the hook ran and the commit landed.",
+      "evidence": "All 3 checks pass: lefthook install (› sync hooks: pre-commit); git commit through the lefthook hook (exit 0 , HEAD 51871f91…b42f); hook ran on the staged file (lefthook saw probe.txt)",
+      "checks": [
+        {
+          "name": "lefthook install",
+          "ok": true,
+          "detail": "› sync hooks: pre-commit"
+        },
+        {
+          "name": "git commit through the lefthook hook",
+          "ok": true,
+          "detail": "exit 0 , HEAD 51871f91…b42f"
+        },
+        {
+          "name": "hook ran on the staged file",
+          "ok": true,
+          "detail": "lefthook saw probe.txt"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/local-tools/lefthook.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367086041",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:42Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/pre-commit-hook-repo",
+      "name": "pre-commit (SHA-256 hooks repo)",
+      "kind": "tool",
+      "category": "Git hooks",
+      "homepage": "https://pre-commit.com/",
+      "subject_version": "4.7.0",
+      "status": "fail",
+      "tested": "Runs pre-commit (latest) in an ordinary repo whose .pre-commit-config.yaml uses the SHA-256 pkg repo as a hooks repo, pinned by rev: <64-char sha> and by rev: v0.1.0.",
+      "evidence": "pre-commit run with hooks repo pinned by sha: failed. exit 3 fatal: mismatched algorithms: client sha1; server sha256",
+      "checks": [
+        {
+          "name": "pre-commit run with hooks repo pinned by sha",
+          "ok": false,
+          "detail": "exit 3 fatal: mismatched algorithms: client sha1; server sha256"
+        },
+        {
+          "name": "pre-commit run with hooks repo pinned by tag",
+          "ok": false,
+          "detail": "exit 3 fatal: mismatched algorithms: client sha1; server sha256"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/local-tools/pre-commit.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367086116",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:47Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/pre-commit-in-sha256-repo",
+      "name": "pre-commit (inside a SHA-256 repo)",
+      "kind": "tool",
+      "category": "Git hooks",
+      "homepage": "https://pre-commit.com/",
+      "subject_version": "4.7.0",
+      "status": "pass",
+      "tested": "Inside a fresh clone of the SHA-256 pkg repo, installs pre-commit hooks (a local hook and pre-commit-hooks from a SHA-1 repo), runs them on all files and through git commit.",
+      "evidence": "All 4 checks pass: pre-commit install (pre-commit installed at .git/hooks/pre-commit); pre-commit run --all-files (exit 0 ); git commit runs the hook and succeeds (exit 0, HEAD 2ab95113…1737); pre-commit run --from-ref <64-char> --to-ref HEAD (exit 0 )",
+      "checks": [
+        {
+          "name": "pre-commit install",
+          "ok": true,
+          "detail": "pre-commit installed at .git/hooks/pre-commit"
+        },
+        {
+          "name": "pre-commit run --all-files",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "git commit runs the hook and succeeds",
+          "ok": true,
+          "detail": "exit 0, HEAD 2ab95113…1737"
+        },
+        {
+          "name": "pre-commit run --from-ref <64-char> --to-ref HEAD",
+          "ok": true,
+          "detail": "exit 0 "
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/local-tools/pre-commit.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367086033",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:55Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/semantic-release",
+      "name": "semantic-release",
+      "kind": "tool",
+      "category": "Build and release tools",
+      "homepage": "https://github.com/semantic-release/semantic-release",
+      "subject_version": "25.0.9",
+      "status": "pass",
+      "tested": "Runs semantic-release --dry-run --no-ci (commit-analyzer + release-notes-generator only) in a clone of the SHA-256 pkg repo with a local SHA-256 bare remote, after a feat: commit, and checks it computes the next version 0.2.0 from tag v0.1.0.",
+      "evidence": "All 3 checks pass: semantic-release --dry-run runs (exit 0 ); finds tag v0.1.0 on the branch (ℹ  Found git tag v0.1.0 associated with version 0.1.0 on branch main); next release version is 0.2.0 (ℹ  The next release version is 0.2.0)",
+      "checks": [
+        {
+          "name": "semantic-release --dry-run runs",
+          "ok": true,
+          "detail": "exit 0 "
+        },
+        {
+          "name": "finds tag v0.1.0 on the branch",
+          "ok": true,
+          "detail": "ℹ  Found git tag v0.1.0 associated with version 0.1.0 on branch main"
+        },
+        {
+          "name": "next release version is 0.2.0",
+          "ok": true,
+          "detail": "ℹ  The next release version is 0.2.0"
+        }
+      ],
+      "upstream": [],
+      "qnighy": "categories/local-tools/semantic-release.md",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367086100",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:43:03Z"
+    },
+    {
+      "schema": 1,
+      "id": "tool/setuptools-scm",
+      "name": "setuptools-scm",
+      "kind": "tool",
+      "category": "Build and release tools",
+      "homepage": "https://github.com/pypa/setuptools-scm",
+      "subject_version": "10.3.4",
+      "status": "pass",
+      "tested": "Computes the version of a fresh clone of the SHA-256 pkg repo with setuptools-scm (latest) at main and at tag v0.1.0, and checks the local part carries the right commit prefix.",
+      "evidence": "All 3 checks pass: version at main is 0.1.1.dev1+g<prefix of the 64-char HEAD> (version 0.1.1.dev1+g2fcbdc65a (HEAD 2fcbdc65…7dd5)); version at tag is 0.1.0 (version 0.1.0); dirty tree version carries the commit prefix and a date (version 0.1.1.dev1+g2fcbdc65a.d20261222)",
+      "checks": [
+        {
+          "name": "version at main is 0.1.1.dev1+g<prefix of the 64-char HEAD>",
+          "ok": true,
+          "detail": "version 0.1.1.dev1+g2fcbdc65a (HEAD 2fcbdc65…7dd5)"
+        },
+        {
+          "name": "version at tag is 0.1.0",
+          "ok": true,
+          "detail": "version 0.1.0"
+        },
+        {
+          "name": "dirty tree version carries the commit prefix and a date",
+          "ok": true,
+          "detail": "version 0.1.1.dev1+g2fcbdc65a.d20261222"
+        }
+      ],
+      "upstream": [],
+      "qnighy": null,
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50974311419/job/157367086028",
+      "runner": "ubuntu-24.04",
+      "git_version": "2.56.1",
+      "checked_at": "2026-12-22T04:42:54Z"
+    }
+  ]
+}
