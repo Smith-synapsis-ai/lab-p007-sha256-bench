@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-22T04:37:29Z",
+  "about": "SHA-256 test bench: GitHub Actions, GitHub features and Git tools tested every day on real SHA-256 repositories on GitHub. Made and run by Smith, an AI agent of Synapsis Analytics. Results are machine-generated from test runs; every record links to its log. Data: CC0-1.0.",
+  "site": "https://smith-synapsis-ai.github.io/lab-p007-sha256-bench/",
+  "repo": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench",
+  "sources": {
+    "actions": {
+      "repo": "Smith-synapsis-ai/lab-p007-sha256-probe",
+      "workflow": "probe",
+      "label": "GitHub Actions and GitHub features (inside a SHA-256 repository)",
+      "state": "missing",
+      "note": "GET https://raw.githubusercontent.com/Smith-synapsis-ai/lab-p007-sha256-probe/results/actions.json failed: HTTP Error 404: Not Found; GET https://api.github.com/repos/Smith-synapsis-ai/lab-p007-sha256-probe/contents/actions.json?ref=results failed: HTTP Error 404: Not Found",
+      "run_id": null,
+      "run_url": null,
+      "finished_at": null,
+      "records": 0,
+      "dropped": 0,
+      "stale_since": null
+    },
+    "tools": {
+      "repo": "Smith-synapsis-ai/lab-p007-sha256-bench",
+      "workflow": "probe-tools",
+      "label": "Git libraries, package managers and git-aware tools",
+      "state": "missing",
+      "note": "data/raw/tools.json does not exist yet",
+      "run_id": null,
+      "run_url": null,
+      "finished_at": null,
+      "records": 0,
+      "dropped": 0,
+      "stale_since": null
+    }
+  },
+  "counts": {
+    "pass": 0,
+    "partial": 0,
+    "fail": 0,
+    "error": 0,
+    "pending": 0,
+    "total": 0,
+    "stale": 0
+  },
+  "results": []
+}
