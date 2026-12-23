@@ -77,3 +77,81 @@ date,id,kind,name,subject_version,status,run_url
 2026-12-22,tool/pre-commit-in-sha256-repo,tool,pre-commit (inside a SHA-256 repo),4.7.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666195128
 2026-12-22,tool/semantic-release,tool,semantic-release,25.0.9,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666195439
 2026-12-22,tool/setuptools-scm,tool,setuptools-scm,10.3.4,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51063624275/job/157666195615
+2026-12-23,action/actions-attest-build-provenance,action,actions/attest-build-provenance,v4.2.2,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754393
+2026-12-23,action/actions-cache,action,actions/cache (save + restore),v6.1.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754019
+2026-12-23,action/actions-checkout,action,actions/checkout,v7.0.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753225
+2026-12-23,action/actions-checkout-full-history,action,"actions/checkout (fetch-depth: 0, fetch-tags)",v7.0.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753363
+2026-12-23,action/actions-checkout-push,action,actions/checkout + git push,v7.0.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753437
+2026-12-23,action/actions-checkout-ref-sha,action,actions/checkout (ref: 64-char SHA),v7.0.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753348
+2026-12-23,action/actions-checkout-sparse-partial,action,actions/checkout (sparse-checkout + filter: blob:none),v7.0.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753375
+2026-12-23,action/actions-checkout-submodules,action,actions/checkout (submodules: true),v7.0.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753509
+2026-12-23,action/actions-deploy-pages,action,actions/configure-pages + upload-pages-artifact + deploy-pages,"configure-pages v6.0.0, upload-pages-artifact v5.0.1, deploy-pages v5.0.1",pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753999
+2026-12-23,action/actions-github-script,action,actions/github-script,v9.0.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754063
+2026-12-23,action/actions-setup-go-vcs-stamp,action,actions/setup-go + go build VCS stamping,v7.1.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753988
+2026-12-23,action/actions-setup-node-npm-cache,action,actions/setup-node (cache: npm),v7.2.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754018
+2026-12-23,action/actions-setup-node-npm-cache-restore,action,"actions/setup-node (cache: npm, second job)",v7.2.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360881255
+2026-12-23,action/actions-setup-python-pip-cache,action,actions/setup-python (cache: pip),v7.1.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753925
+2026-12-23,action/actions-upload-download-artifact,action,actions/upload-artifact + actions/download-artifact,upload-artifact v7.0.2 / download-artifact v8.0.2,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753511
+2026-12-23,action/docker-build-push-action,action,docker/build-push-action + docker/metadata-action,"build-push-action v7.4.0, metadata-action v6.2.0, buildx v0.39.1",pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754061
+2026-12-23,action/dorny-paths-filter,action,dorny/paths-filter,v4.0.3,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754350
+2026-12-23,action/github-codeql-action-analyze,action,github/codeql-action (init + analyze),v4.39.7,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754541
+2026-12-23,action/github-codeql-action-upload-sarif,action,github/codeql-action/upload-sarif,v4.39.7,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753972
+2026-12-23,action/peter-evans-create-pull-request,action,peter-evans/create-pull-request,v8.1.4,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754011
+2026-12-23,action/pre-commit-action,action,pre-commit/action,v3.0.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754112
+2026-12-23,action/softprops-action-gh-release,action,softprops/action-gh-release,v3.1.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754055
+2026-12-23,action/stefanzweifel-git-auto-commit-action,action,stefanzweifel/git-auto-commit-action,v7.3.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754373
+2026-12-23,action/tj-actions-changed-files,action,tj-actions/changed-files,v47.0.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754354
+2026-12-23,library/dulwich,library,Dulwich,1.2.22,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841817
+2026-12-23,library/git-cli,library,Git (CLI),2.56.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841875
+2026-12-23,library/git2-rs,library,git2-rs (libgit2),git2 v0.22.0 (libgit2-sys v0.19.0+2.0.0),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841939
+2026-12-23,library/gitoxide,library,gitoxide (gix CLI),v0.62.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841894
+2026-12-23,library/gitpython,library,GitPython,3.2.1,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841808
+2026-12-23,library/go-git,library,go-git (v5),v5.19.5,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841886
+2026-12-23,library/go-git-v6,library,go-git (v6),v6.0.0-beta.2,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841916
+2026-12-23,library/isomorphic-git,library,isomorphic-git,1.45.16,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841940
+2026-12-23,library/jgit,library,JGit,8.0.0.202612020050-r (Java 25.0.5.1),fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841938
+2026-12-23,library/libgit2sharp,library,LibGit2Sharp,0.32.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841858
+2026-12-23,library/pygit2,library,pygit2 (libgit2),1.21.1 (libgit2 1.9.8),fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841911
+2026-12-23,library/rugged,library,Rugged (libgit2),1.9.8 (libgit2 1.9.8),fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841888
+2026-12-23,library/simple-git,library,simple-git,4.3.0,partial,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841948
+2026-12-23,pkg/bundler,package-manager,Bundler,4.1.4,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841959
+2026-12-23,pkg/cargo-git-cli,package-manager,Cargo (git-cli),1.100.1,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842149
+2026-12-23,pkg/cargo-git-default-hash,package-manager,"Cargo (git-cli, workaround: GIT_DEFAULT_HASH=sha256)",1.100.1,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841942
+2026-12-23,pkg/cargo-libgit2,package-manager,Cargo (default),1.100.1,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842044
+2026-12-23,pkg/cargo-sha256-cache-db,package-manager,"Cargo (git-cli, workaround: pre-created SHA-256 cache repo)",1.100.1,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377841972
+2026-12-23,pkg/composer,package-manager,Composer,2.11.4,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842020
+2026-12-23,pkg/go-modules-direct,package-manager,Go modules (direct),go1.26.11,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842007
+2026-12-23,pkg/go-modules-proxy,package-manager,Go modules (proxy),go1.26.11,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842080
+2026-12-23,pkg/npm,package-manager,npm CLI,12.2.3,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842086
+2026-12-23,pkg/pip,package-manager,pip,26.3.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842198
+2026-12-23,pkg/pnpm,package-manager,pnpm,12.30.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842064
+2026-12-23,pkg/pnpm-frozen-reinstall,package-manager,"pnpm (frozen reinstall, empty store)",12.30.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842067
+2026-12-23,pkg/poetry,package-manager,Poetry,2.5.3,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842179
+2026-12-23,pkg/swiftpm,package-manager,Swift Package Manager,6.4.3,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842167
+2026-12-23,pkg/uv,package-manager,uv,0.14.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842143
+2026-12-23,pkg/uv-git-default-hash,package-manager,uv (workaround: GIT_DEFAULT_HASH=sha256),0.14.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842127
+2026-12-23,pkg/uv-sha256-cache-db,package-manager,uv (workaround: pre-created SHA-256 cache repo),0.14.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377842097
+2026-12-23,pkg/yarn-berry,package-manager,Yarn Berry (4.x),4.19.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377844898
+2026-12-23,pkg/yarn-classic,package-manager,Yarn Classic (1.x),1.22.22,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845002
+2026-12-23,platform/actions-reusable-workflow-pin-64,platform,Reusable workflow pinned by 64-char SHA,github.com (Actions),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754721
+2026-12-23,platform/actions-uses-local,platform,uses: ./path (local composite action),github.com (Actions runner),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754406
+2026-12-23,platform/actions-uses-pin-64,platform,uses: owner/repo/path@<64-char SHA>,github.com (Actions runner),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754542
+2026-12-23,platform/actions-uses-tag,platform,uses: owner/repo/path@<tag>,github.com (Actions runner),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754524
+2026-12-23,platform/dependabot-version-updates,platform,Dependabot version updates (npm),github.com (2026-12-23),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754606
+2026-12-23,platform/gh-cli,platform,GitHub CLI (gh),gh 2.106.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360753952
+2026-12-23,platform/git-push-orphan-force,platform,git push --force of an orphan branch (Actions GITHUB_TOKEN),"github.com (2026-12-23), git 2.56.1",pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158361667537
+2026-12-23,platform/graphql-object-oid,platform,"GraphQL API (object(oid:), history)",github.com (2026-12-23),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754482
+2026-12-23,platform/raw-codeload-patch,platform,"raw.githubusercontent.com, codeload archives, .patch URLs",github.com (2026-12-23),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754505
+2026-12-23,platform/rest-git-data,platform,"REST Git data API (blobs, trees, commits, refs) + commits/compare",github.com (2026-12-23),pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613/job/158360754449
+2026-12-23,tool/commitlint,tool,commitlint,21.3.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845154
+2026-12-23,tool/dotnet-sourcelink,tool,"dotnet build (SourceLink, Microsoft.Build.Tasks.Git)",.NET SDK 11.0.100,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845047
+2026-12-23,tool/git-filter-repo,tool,git-filter-repo,2.47.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845031
+2026-12-23,tool/hatch-vcs,tool,hatch-vcs,hatch-vcs 0.5.0 / hatchling 1.33.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845056
+2026-12-23,tool/husky-lint-staged,tool,Husky + lint-staged,husky 9.1.7 / lint-staged 17.7.1,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845460
+2026-12-23,tool/lefthook,tool,lefthook,2.3.3,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845435
+2026-12-23,tool/pre-commit-default-object-format,tool,"pre-commit (SHA-256 hooks repo, workaround: init.defaultObjectFormat=sha256)",4.7.0,partial,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377845937
+2026-12-23,tool/pre-commit-git-default-hash,tool,"pre-commit (SHA-256 hooks repo, workaround: GIT_DEFAULT_HASH=sha256)",4.7.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377846095
+2026-12-23,tool/pre-commit-hook-repo,tool,pre-commit (SHA-256 hooks repo),4.7.0,fail,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377847288
+2026-12-23,tool/pre-commit-in-sha256-repo,tool,pre-commit (inside a SHA-256 repo),4.7.0,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377847502
+2026-12-23,tool/semantic-release,tool,semantic-release,25.0.9,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377847865
+2026-12-23,tool/setuptools-scm,tool,setuptools-scm,10.3.4,pass,https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/51271689064/job/158377847486
