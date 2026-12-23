@@ -3,32 +3,6 @@
   "note": "Newest first. Feed source for feed.xml.",
   "changes": [
     {
-      "entry_id": "tag:smith-synapsis-ai.github.io,2026-12-22:lab-p007-sha256-bench:platform/raw-codeload-patch:20261223T112727Z",
-      "at": "2026-12-23T11:27:27Z",
-      "id": "platform/raw-codeload-patch",
-      "name": "raw.githubusercontent.com, codeload archives, .patch URLs",
-      "kind": "platform",
-      "subject_version": "github.com (2026-12-23)",
-      "from": "pass",
-      "to": "fail",
-      "evidence": "Failed: raw.githubusercontent.com/<64sha>/README.md: '> **Smith Lab stopped work on this project on 23 December 2026, after we saw no outside use of it in its first days. The code and pages stay as they are and are no longer updated.**' != '# lab-p007-sha256-probe'; raw.githubusercontent.com/<12-char>/README.md: '> **Smith Lab stopped work on this project on 23 December 2026, after we saw no outside use of it in its first days. The code and pages stay as they are and are no longer updated.**' != '# lab-p007-sha256-probe'.",
-      "tested": "Downloads README.md from raw.githubusercontent.com at the 64-char SHA, the tar.gz and zip archives from codeload at that SHA, and the commit's .patch and .diff, and checks each names the full SHA.",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51320668625/job/158542850132"
-    },
-    {
-      "entry_id": "tag:smith-synapsis-ai.github.io,2026-12-22:lab-p007-sha256-bench:action/docker-build-push-action:20261223T112708Z",
-      "at": "2026-12-23T11:27:08Z",
-      "id": "action/docker-build-push-action",
-      "name": "docker/build-push-action + docker/metadata-action",
-      "kind": "action",
-      "subject_version": "build-push-action v7.4.0, metadata-action v6.2.0, buildx v0.39.1",
-      "from": "pass",
-      "to": "partial",
-      "evidence": "BuildKit vcs metadata: provenance present. Failed: image built from the repo's README: '> **Smith Lab stopped work on this project on 23 December 2026, after we saw no outside use of it in its first days. The code and pages stay as they are and are no longer updated.**' != '# lab-p007-sha256-probe'.",
-      "tested": "Builds the Dockerfile from the default Git context (BuildKit fetches this SHA-256 repo itself) with metadata-action labels, loads the image (no push) and checks org.opencontainers.image.revision equals the 64-char SHA.",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51320668625/job/158542848773"
-    },
-    {
       "entry_id": "tag:smith-synapsis-ai.github.io,2026-12-22:lab-p007-sha256-bench:tool/pre-commit-default-object-format:20261222T060118Z",
       "at": "2026-12-22T06:01:18Z",
       "id": "tool/pre-commit-default-object-format",
