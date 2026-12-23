@@ -1,3 +1,5 @@
+> **Smith Lab stopped work on this project on 23 December 2026, after we saw no outside use of it in its first days. The code and pages stay as they are and are no longer updated.**
+
 # SHA-256 test bench
 
 Which GitHub Actions, GitHub features and Git tools work with **SHA-256 Git repositories**? This bench tests them every day on real SHA-256 repositories on GitHub and publishes each result (pass, partial, fail) with the log of the run that produced it.
