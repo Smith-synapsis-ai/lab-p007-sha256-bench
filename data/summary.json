@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T07:03:40Z",
+  "generated_at": "2026-12-23T11:29:19Z",
   "counts": {
-    "pass": 55,
-    "partial": 2,
-    "fail": 21,
+    "pass": 53,
+    "partial": 3,
+    "fail": 22,
     "error": 0,
     "pending": 0,
     "total": 78,
@@ -14,8 +14,8 @@
     "action": {
       "label": "GitHub Actions",
       "total": 24,
-      "pass": 23,
-      "partial": 0,
+      "pass": 22,
+      "partial": 1,
       "fail": 1,
       "error": 0,
       "pending": 0
@@ -23,9 +23,9 @@
     "platform": {
       "label": "GitHub platform",
       "total": 10,
-      "pass": 10,
+      "pass": 9,
       "partial": 0,
-      "fail": 0,
+      "fail": 1,
       "error": 0,
       "pending": 0
     },
@@ -61,8 +61,8 @@
     "actions": {
       "state": "ok",
       "records": 34,
-      "finished_at": "2026-12-23T06:32:32Z",
-      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51266457613"
+      "finished_at": "2026-12-23T11:28:30Z",
+      "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51320668625"
     },
     "tools": {
       "state": "ok",
@@ -72,13 +72,13 @@
     }
   },
   "last_change": {
-    "at": "2026-12-22T06:01:18Z",
-    "id": "tool/pre-commit-default-object-format",
-    "name": "pre-commit (SHA-256 hooks repo, workaround: init.defaultObjectFormat=sha256)",
-    "subject_version": "4.7.0",
-    "from": null,
-    "to": "partial",
-    "title": "pre-commit (SHA-256 hooks repo, workaround: init.defaultObjectFormat=sha256) 4.7.0: new probe, partial",
-    "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-bench/actions/runs/50985980627/job/157405079603"
+    "at": "2026-12-23T11:27:27Z",
+    "id": "platform/raw-codeload-patch",
+    "name": "raw.githubusercontent.com, codeload archives, .patch URLs",
+    "subject_version": "github.com (2026-12-23)",
+    "from": "pass",
+    "to": "fail",
+    "title": "raw.githubusercontent.com, codeload archives, .patch URLs github.com (2026-12-23): pass → fail",
+    "run_url": "https://github.com/Smith-synapsis-ai/lab-p007-sha256-probe/actions/runs/51320668625/job/158542850132"
   }
 }
